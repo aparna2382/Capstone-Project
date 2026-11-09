@@ -1,0 +1,29 @@
+version: 2
+
+sources:
+  - name: raw_real
+    schema: raw_real
+    tables:
+      - name: trase_flows
+      - name: territorial_deforestation
+      - name: eu_trade_exposure
+      - name: eu_consumption_embedded
+
+  - name: raw_synth
+    schema: raw_synth
+    tables:
+      - name: dim_commodity
+      - name: dim_country
+      - name: dim_plot
+      - name: dim_supplier
+      - name: fact_audits
+      - name: fact_batch_plot_screening
+      - name: fact_compliance_cost_monthly
+      - name: fact_deforestation_alerts
+      - name: fact_plot_geodata_submissions
+      - name: fact_risk_cases
+      - name: fact_shipment_batches
+      - name: fact_supplier_data_requests
+      - name: fact_supplier_monthly_scorecard
+      - name: kpi_monthly_by_country_commodity
+      - name: kpi_monthly_summary

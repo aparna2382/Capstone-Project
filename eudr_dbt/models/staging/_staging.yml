@@ -1,0 +1,30 @@
+version: 2
+
+models:
+  - name: stg_real__trase_flows
+    columns:
+      - name: commodity
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['Cocoa', 'Palm oil']
+      - name: year
+        data_tests: [not_null]
+      - name: volume_t
+        data_tests: [not_null]
+
+  - name: stg_real__territorial_deforestation
+    columns:
+      - name: iso3
+        data_tests: [not_null]
+      - name: deforestation_ha
+        data_tests: [not_null]
+
+  - name: stg_synth__kpi_by_country_commodity
+    columns:
+      - name: commodity
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['Cocoa', 'Palm oil']

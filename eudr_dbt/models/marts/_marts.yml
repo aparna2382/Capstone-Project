@@ -1,0 +1,19 @@
+version: 2
+
+models:
+  - name: mart_country_commodity_year
+    columns:
+      - name: country_iso
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['CIV', 'IDN']
+      - name: commodity
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['Cocoa', 'Palm oil']
+      - name: year
+        data_tests: [not_null]
