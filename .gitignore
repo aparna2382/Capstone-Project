@@ -1,0 +1,10 @@
+# Large data: describe the source in the README instead
+data/
+logs/
+# Python / Jupyter
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+
+# macOS
+.DS_Store
