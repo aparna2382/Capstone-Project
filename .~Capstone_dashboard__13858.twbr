@@ -1,0 +1,3486 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20263.26.1022.1645                               -->
+<workbook _.fcp.WorkbookFingerprinting.true...author-id='302d30556bfeca20999b17e60b2a8601dc2b37dbaea02fdb8a8c868604e9af6a' _.fcp.WorkbookFingerprinting.true...creator-author-id='302d30556bfeca20999b17e60b2a8601dc2b37dbaea02fdb8a8c868604e9af6a' _.fcp.WorkbookFingerprinting.true...creator-license-type='paid' _.fcp.WorkbookFingerprinting.true...creator-machine-id='35c84d24ace073813ea5cdb12e32f497b45247e3eb295a1b8b5d995fe1596b99' _.fcp.WorkbookFingerprinting.true...license-type='paid' _.fcp.WorkbookFingerprinting.true...machine-id='35c84d24ace073813ea5cdb12e32f497b45247e3eb295a1b8b5d995fe1596b99' locale='en_US' original-version='18.1' source-build='2026.3.0 (20263.26.1022.1645)' source-platform='mac' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <SortTagCleanup />
+    <VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+    <_.fcp.WorkbookFingerprinting.true...WorkbookFingerprinting />
+    <ZoneBackgroundTransparency />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='eudr_capstone' inline='true' name='federated.0aka5ri1fhw8gs1gt79p914cadbs' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='localhost' name='postgres.0jjmtez16fuunk14io0x31arhxyo'>
+            <connection authentication='username-password' class='postgres' dbname='eudr_capstone' one-time-sql='' port='5432' server='localhost' username='aparnadixit' />
+          </named-connection>
+        </named-connections>
+        <relation connection='postgres.0jjmtez16fuunk14io0x31arhxyo' name='mart_country_commodity_year' table='[analytics].[mart_country_commodity_year]' type='table' />
+        <metadata-records>
+          <metadata-record class='column'>
+            <remote-name>country_iso</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[country_iso]</local-name>
+            <parent-name>[mart_country_commodity_year]</parent-name>
+            <remote-alias>country_iso</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>2147483647</width>
+            <contains-null>true</contains-null>
+            <cast-to-local-type>true</cast-to-local-type>
+            <collation flag='0' name='LEN_RUS' />
+            <attributes>
+              <attribute datatype='string' name='TypeIsVarchar'>&quot;true&quot;</attribute>
+            </attributes>
+            <object-id>[mart_country_commodity_year (analytics.mart_country_commodity_year)_F6C3061B16C5438C877F79B87F03A228]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>commodity</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[commodity]</local-name>
+            <parent-name>[mart_country_commodity_year]</parent-name>
+            <remote-alias>commodity</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>2147483647</width>
+            <contains-null>true</contains-null>
+            <cast-to-local-type>true</cast-to-local-type>
+            <collation flag='0' name='LEN_RUS' />
+            <attributes>
+              <attribute datatype='string' name='TypeIsVarchar'>&quot;true&quot;</attribute>
+            </attributes>
+            <object-id>[mart_country_commodity_year (analytics.mart_country_commodity_year)_F6C3061B16C5438C877F79B87F03A228]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>year</remote-name>
+            <remote-type>3</remote-type>
+            <local-name>[year]</local-name>
+            <parent-name>[mart_country_commodity_year]</parent-name>
+            <remote-alias>year</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>10</precision>
+            <contains-null>true</contains-null>
+            <object-id>[mart_country_commodity_year (analytics.mart_country_commodity_year)_F6C3061B16C5438C877F79B87F03A228]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>volume_t</remote-name>
+            <remote-type>131</remote-type>
+            <local-name>[volume_t]</local-name>
+            <parent-name>[mart_country_commodity_year]</parent-name>
+            <remote-alias>volume_t</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>17</precision>
+            <contains-null>true</contains-null>
+            <object-id>[mart_country_commodity_year (analytics.mart_country_commodity_year)_F6C3061B16C5438C877F79B87F03A228]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>eu_share</remote-name>
+            <remote-type>131</remote-type>
+            <local-name>[eu_share]</local-name>
+            <parent-name>[mart_country_commodity_year]</parent-name>
+            <remote-alias>eu_share</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>17</precision>
+            <contains-null>true</contains-null>
+            <object-id>[mart_country_commodity_year (analytics.mart_country_commodity_year)_F6C3061B16C5438C877F79B87F03A228]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>unknown_origin_share</remote-name>
+            <remote-type>131</remote-type>
+            <local-name>[unknown_origin_share]</local-name>
+            <parent-name>[mart_country_commodity_year]</parent-name>
+            <remote-alias>unknown_origin_share</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>17</precision>
+            <contains-null>true</contains-null>
+            <object-id>[mart_country_commodity_year (analytics.mart_country_commodity_year)_F6C3061B16C5438C877F79B87F03A228]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>deforestation_ha</remote-name>
+            <remote-type>131</remote-type>
+            <local-name>[deforestation_ha]</local-name>
+            <parent-name>[mart_country_commodity_year]</parent-name>
+            <remote-alias>deforestation_ha</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>17</precision>
+            <contains-null>true</contains-null>
+            <object-id>[mart_country_commodity_year (analytics.mart_country_commodity_year)_F6C3061B16C5438C877F79B87F03A228]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>batches</remote-name>
+            <remote-type>131</remote-type>
+            <local-name>[batches]</local-name>
+            <parent-name>[mart_country_commodity_year]</parent-name>
+            <remote-alias>batches</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>17</precision>
+            <contains-null>true</contains-null>
+            <object-id>[mart_country_commodity_year (analytics.mart_country_commodity_year)_F6C3061B16C5438C877F79B87F03A228]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>plot_traceability</remote-name>
+            <remote-type>131</remote-type>
+            <local-name>[plot_traceability]</local-name>
+            <parent-name>[mart_country_commodity_year]</parent-name>
+            <remote-alias>plot_traceability</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>17</precision>
+            <contains-null>true</contains-null>
+            <object-id>[mart_country_commodity_year (analytics.mart_country_commodity_year)_F6C3061B16C5438C877F79B87F03A228]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>high_risk_volume_share</remote-name>
+            <remote-type>131</remote-type>
+            <local-name>[high_risk_volume_share]</local-name>
+            <parent-name>[mart_country_commodity_year]</parent-name>
+            <remote-alias>high_risk_volume_share</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>17</precision>
+            <contains-null>true</contains-null>
+            <object-id>[mart_country_commodity_year (analytics.mart_country_commodity_year)_F6C3061B16C5438C877F79B87F03A228]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>dds_before_customs_rate</remote-name>
+            <remote-type>131</remote-type>
+            <local-name>[dds_before_customs_rate]</local-name>
+            <parent-name>[mart_country_commodity_year]</parent-name>
+            <remote-alias>dds_before_customs_rate</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>17</precision>
+            <contains-null>true</contains-null>
+            <object-id>[mart_country_commodity_year (analytics.mart_country_commodity_year)_F6C3061B16C5438C877F79B87F03A228]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>value_at_risk_eur</remote-name>
+            <remote-type>131</remote-type>
+            <local-name>[value_at_risk_eur]</local-name>
+            <parent-name>[mart_country_commodity_year]</parent-name>
+            <remote-alias>value_at_risk_eur</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>17</precision>
+            <contains-null>true</contains-null>
+            <object-id>[mart_country_commodity_year (analytics.mart_country_commodity_year)_F6C3061B16C5438C877F79B87F03A228]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='mart_country_commodity_year' datatype='table' name='[__tableau_internal_object_id__].[mart_country_commodity_year (analytics.mart_country_commodity_year)_F6C3061B16C5438C877F79B87F03A228]' role='measure' type='quantitative' />
+      <column caption='Batches' datatype='real' name='[batches]' role='measure' type='quantitative' />
+      <column caption='Commodity' datatype='string' name='[commodity]' role='dimension' type='nominal' />
+      <column caption='Country Iso' datatype='string' name='[country_iso]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+      <column caption='Dds Before Customs Rate' datatype='real' default-format='p0%' name='[dds_before_customs_rate]' role='measure' type='quantitative' />
+      <column caption='Deforestation Ha' datatype='real' default-format='n#,##0;-#,##0' name='[deforestation_ha]' role='measure' type='quantitative' />
+      <column caption='Eu Share' datatype='real' default-format='p0.0%' name='[eu_share]' role='measure' type='quantitative' />
+      <column caption='High Risk Volume Share' datatype='real' default-format='p0%' name='[high_risk_volume_share]' role='measure' type='quantitative' />
+      <column caption='Plot Traceability' datatype='real' default-format='p0%' name='[plot_traceability]' role='measure' type='quantitative' />
+      <column caption='Unknown Origin Share' datatype='real' default-format='p0.0%' name='[unknown_origin_share]' role='measure' type='quantitative' />
+      <column caption='Value At Risk Eur' datatype='real' default-format='c&quot;€&quot;#,##0,,M;-&quot;€&quot;#,##0,,M' name='[value_at_risk_eur]' role='measure' type='quantitative' />
+      <column caption='Volume T' datatype='real' name='[volume_t]' role='measure' type='quantitative' />
+      <column caption='Year' datatype='integer' name='[year]' role='dimension' type='quantitative' />
+      <column-instance column='[commodity]' derivation='None' name='[none:commodity:nk]' pivot='key' type='nominal' />
+      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
+        <connection access_mode='readonly' authentication='auth-none' author-locale='en_US' class='hyper' dbname='Data/Capstone_dashboard.twb Files/eudr_capstone.hyper' default-settings='yes' schema='Extract' sslmode='' tablename='Extract' update-time='11/12/2026 11:16:33 AM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <refresh>
+            <refresh-event add-from-file-path='eudr_capstone' increment-value='%null%' refresh-type='create' rows-inserted='10' timestamp-start='2026-11-12 11:16:33.568' />
+          </refresh>
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>country_iso</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[country_iso]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>country_iso</remote-alias>
+              <ordinal>0</ordinal>
+              <family>mart_country_commodity_year</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[mart_country_commodity_year (analytics.mart_country_commodity_year)_F6C3061B16C5438C877F79B87F03A228]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>commodity</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[commodity]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>commodity</remote-alias>
+              <ordinal>1</ordinal>
+              <family>mart_country_commodity_year</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[mart_country_commodity_year (analytics.mart_country_commodity_year)_F6C3061B16C5438C877F79B87F03A228]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>year</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[year]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>year</remote-alias>
+              <ordinal>2</ordinal>
+              <family>mart_country_commodity_year</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[mart_country_commodity_year (analytics.mart_country_commodity_year)_F6C3061B16C5438C877F79B87F03A228]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>volume_t</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[volume_t]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>volume_t</remote-alias>
+              <ordinal>3</ordinal>
+              <family>mart_country_commodity_year</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>10</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[mart_country_commodity_year (analytics.mart_country_commodity_year)_F6C3061B16C5438C877F79B87F03A228]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>eu_share</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[eu_share]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>eu_share</remote-alias>
+              <ordinal>4</ordinal>
+              <family>mart_country_commodity_year</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>10</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[mart_country_commodity_year (analytics.mart_country_commodity_year)_F6C3061B16C5438C877F79B87F03A228]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>unknown_origin_share</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[unknown_origin_share]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>unknown_origin_share</remote-alias>
+              <ordinal>5</ordinal>
+              <family>mart_country_commodity_year</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>10</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[mart_country_commodity_year (analytics.mart_country_commodity_year)_F6C3061B16C5438C877F79B87F03A228]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>deforestation_ha</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[deforestation_ha]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>deforestation_ha</remote-alias>
+              <ordinal>6</ordinal>
+              <family>mart_country_commodity_year</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>10</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[mart_country_commodity_year (analytics.mart_country_commodity_year)_F6C3061B16C5438C877F79B87F03A228]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>batches</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[batches]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>batches</remote-alias>
+              <ordinal>7</ordinal>
+              <family>mart_country_commodity_year</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>9</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[mart_country_commodity_year (analytics.mart_country_commodity_year)_F6C3061B16C5438C877F79B87F03A228]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>plot_traceability</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[plot_traceability]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>plot_traceability</remote-alias>
+              <ordinal>8</ordinal>
+              <family>mart_country_commodity_year</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>9</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[mart_country_commodity_year (analytics.mart_country_commodity_year)_F6C3061B16C5438C877F79B87F03A228]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>high_risk_volume_share</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[high_risk_volume_share]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>high_risk_volume_share</remote-alias>
+              <ordinal>9</ordinal>
+              <family>mart_country_commodity_year</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>9</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[mart_country_commodity_year (analytics.mart_country_commodity_year)_F6C3061B16C5438C877F79B87F03A228]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>dds_before_customs_rate</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[dds_before_customs_rate]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>dds_before_customs_rate</remote-alias>
+              <ordinal>10</ordinal>
+              <family>mart_country_commodity_year</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>9</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[mart_country_commodity_year (analytics.mart_country_commodity_year)_F6C3061B16C5438C877F79B87F03A228]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>value_at_risk_eur</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[value_at_risk_eur]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>value_at_risk_eur</remote-alias>
+              <ordinal>11</ordinal>
+              <family>mart_country_commodity_year</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>9</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[mart_country_commodity_year (analytics.mart_country_commodity_year)_F6C3061B16C5438C877F79B87F03A228]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:commodity:nk]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;Cocoa&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Palm oil&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <date-options start-of-week='monday' />
+      <object-graph>
+        <objects>
+          <object caption='mart_country_commodity_year' id='mart_country_commodity_year (analytics.mart_country_commodity_year)_F6C3061B16C5438C877F79B87F03A228'>
+            <properties context=''>
+              <relation connection='postgres.0jjmtez16fuunk14io0x31arhxyo' name='mart_country_commodity_year' table='[analytics].[mart_country_commodity_year]' type='table' />
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='mart_kpi_monthly (analytics.mart_kpi_monthly) (eudr_capstone)' inline='true' name='federated.0qpz1ga0pfdtr919zgy0n0n2d3z4' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='localhost' name='postgres.1jiay0f0exrh3v13mzrod182yws2'>
+            <connection authentication='username-password' class='postgres' dbname='eudr_capstone' one-time-sql='' port='5432' server='localhost' username='aparnadixit' />
+          </named-connection>
+        </named-connections>
+        <relation connection='postgres.1jiay0f0exrh3v13mzrod182yws2' name='mart_kpi_monthly' table='[analytics].[mart_kpi_monthly]' type='table' />
+        <metadata-records>
+          <metadata-record class='column'>
+            <remote-name>year_month</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[year_month]</local-name>
+            <parent-name>[mart_kpi_monthly]</parent-name>
+            <remote-alias>year_month</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>2147483647</width>
+            <contains-null>true</contains-null>
+            <cast-to-local-type>true</cast-to-local-type>
+            <collation flag='0' name='LEN_RUS' />
+            <attributes>
+              <attribute datatype='string' name='TypeIsVarchar'>&quot;true&quot;</attribute>
+            </attributes>
+            <object-id>[mart_kpi_monthly (analytics.mart_kpi_monthly)_4D47CB9FB8A944CD9830F5384E7AF16D]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>year</remote-name>
+            <remote-type>3</remote-type>
+            <local-name>[year]</local-name>
+            <parent-name>[mart_kpi_monthly]</parent-name>
+            <remote-alias>year</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>10</precision>
+            <contains-null>true</contains-null>
+            <object-id>[mart_kpi_monthly (analytics.mart_kpi_monthly)_4D47CB9FB8A944CD9830F5384E7AF16D]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>country_iso</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[country_iso]</local-name>
+            <parent-name>[mart_kpi_monthly]</parent-name>
+            <remote-alias>country_iso</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>2147483647</width>
+            <contains-null>true</contains-null>
+            <cast-to-local-type>true</cast-to-local-type>
+            <collation flag='0' name='LEN_RUS' />
+            <attributes>
+              <attribute datatype='string' name='TypeIsVarchar'>&quot;true&quot;</attribute>
+            </attributes>
+            <object-id>[mart_kpi_monthly (analytics.mart_kpi_monthly)_4D47CB9FB8A944CD9830F5384E7AF16D]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>commodity</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[commodity]</local-name>
+            <parent-name>[mart_kpi_monthly]</parent-name>
+            <remote-alias>commodity</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>2147483647</width>
+            <contains-null>true</contains-null>
+            <cast-to-local-type>true</cast-to-local-type>
+            <collation flag='0' name='LEN_RUS' />
+            <attributes>
+              <attribute datatype='string' name='TypeIsVarchar'>&quot;true&quot;</attribute>
+            </attributes>
+            <object-id>[mart_kpi_monthly (analytics.mart_kpi_monthly)_4D47CB9FB8A944CD9830F5384E7AF16D]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>batches</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[batches]</local-name>
+            <parent-name>[mart_kpi_monthly]</parent-name>
+            <remote-alias>batches</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>19</precision>
+            <contains-null>true</contains-null>
+            <object-id>[mart_kpi_monthly (analytics.mart_kpi_monthly)_4D47CB9FB8A944CD9830F5384E7AF16D]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>volume_kg</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[volume_kg]</local-name>
+            <parent-name>[mart_kpi_monthly]</parent-name>
+            <remote-alias>volume_kg</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>19</precision>
+            <contains-null>true</contains-null>
+            <object-id>[mart_kpi_monthly (analytics.mart_kpi_monthly)_4D47CB9FB8A944CD9830F5384E7AF16D]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>value_eur</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[value_eur]</local-name>
+            <parent-name>[mart_kpi_monthly]</parent-name>
+            <remote-alias>value_eur</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>19</precision>
+            <contains-null>true</contains-null>
+            <object-id>[mart_kpi_monthly (analytics.mart_kpi_monthly)_4D47CB9FB8A944CD9830F5384E7AF16D]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>traceable_volume_kg</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[traceable_volume_kg]</local-name>
+            <parent-name>[mart_kpi_monthly]</parent-name>
+            <remote-alias>traceable_volume_kg</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>19</precision>
+            <contains-null>true</contains-null>
+            <object-id>[mart_kpi_monthly (analytics.mart_kpi_monthly)_4D47CB9FB8A944CD9830F5384E7AF16D]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>high_risk_volume_kg</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[high_risk_volume_kg]</local-name>
+            <parent-name>[mart_kpi_monthly]</parent-name>
+            <remote-alias>high_risk_volume_kg</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>19</precision>
+            <contains-null>true</contains-null>
+            <object-id>[mart_kpi_monthly (analytics.mart_kpi_monthly)_4D47CB9FB8A944CD9830F5384E7AF16D]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>dds_before_customs_batches</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[dds_before_customs_batches]</local-name>
+            <parent-name>[mart_kpi_monthly]</parent-name>
+            <remote-alias>dds_before_customs_batches</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>19</precision>
+            <contains-null>true</contains-null>
+            <object-id>[mart_kpi_monthly (analytics.mart_kpi_monthly)_4D47CB9FB8A944CD9830F5384E7AF16D]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>value_at_risk_eur</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[value_at_risk_eur]</local-name>
+            <parent-name>[mart_kpi_monthly]</parent-name>
+            <remote-alias>value_at_risk_eur</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>19</precision>
+            <contains-null>true</contains-null>
+            <object-id>[mart_kpi_monthly (analytics.mart_kpi_monthly)_4D47CB9FB8A944CD9830F5384E7AF16D]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>plot_traceability</remote-name>
+            <remote-type>131</remote-type>
+            <local-name>[plot_traceability]</local-name>
+            <parent-name>[mart_kpi_monthly]</parent-name>
+            <remote-alias>plot_traceability</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>17</precision>
+            <contains-null>true</contains-null>
+            <object-id>[mart_kpi_monthly (analytics.mart_kpi_monthly)_4D47CB9FB8A944CD9830F5384E7AF16D]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>high_risk_volume_share</remote-name>
+            <remote-type>131</remote-type>
+            <local-name>[high_risk_volume_share]</local-name>
+            <parent-name>[mart_kpi_monthly]</parent-name>
+            <remote-alias>high_risk_volume_share</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>17</precision>
+            <contains-null>true</contains-null>
+            <object-id>[mart_kpi_monthly (analytics.mart_kpi_monthly)_4D47CB9FB8A944CD9830F5384E7AF16D]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>dds_before_customs_rate</remote-name>
+            <remote-type>131</remote-type>
+            <local-name>[dds_before_customs_rate]</local-name>
+            <parent-name>[mart_kpi_monthly]</parent-name>
+            <remote-alias>dds_before_customs_rate</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>17</precision>
+            <contains-null>true</contains-null>
+            <object-id>[mart_kpi_monthly (analytics.mart_kpi_monthly)_4D47CB9FB8A944CD9830F5384E7AF16D]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Month' datatype='datetime' name='[Calculation_3477339209883649]' role='dimension' type='ordinal'>
+        <calculation class='tableau' formula='DATEPARSE(&apos;yyyy-MM&apos;, [year_month])' />
+      </column>
+      <column caption='Plot traceability' datatype='real' default-format='p0.0%' name='[Calculation_3477339210084354]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM([traceable_volume_kg]) / SUM([volume_kg])' />
+      </column>
+      <column caption='High-risk share' datatype='real' default-format='p0.0%' name='[Calculation_3477339210407939]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM([high_risk_volume_kg]) / SUM([volume_kg])' />
+      </column>
+      <column caption='DDS before customs' datatype='real' default-format='p0.0%' name='[Calculation_3477339210608644]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM([dds_before_customs_batches]) / SUM([batches])' />
+      </column>
+      <column caption='Value at risk' datatype='integer' default-format='p0.0%' name='[Calculation_3477339214008325]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM([value_at_risk_eur])' />
+      </column>
+      <column caption='Scope' datatype='string' name='[Calculation_3477339229319174]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='IF [commodity] = &apos;Cocoa&apos; AND [country_iso] = &apos;CIV&apos; THEN &quot;Côte d&apos;Ivoire cocoa&quot;&#10;   ELSEIF [commodity] = &apos;Palm oil&apos; AND [country_iso] = &apos;IDN&apos; THEN &quot;Indonesia palm oil&quot;&#10;   END' />
+      </column>
+      <column caption='mart_kpi_monthly' datatype='table' name='[__tableau_internal_object_id__].[mart_kpi_monthly (analytics.mart_kpi_monthly)_4D47CB9FB8A944CD9830F5384E7AF16D]' role='measure' type='quantitative' />
+      <column caption='Batches' datatype='integer' name='[batches]' role='measure' type='quantitative' />
+      <column caption='Commodity' datatype='string' name='[commodity]' role='dimension' type='nominal' />
+      <column caption='Country Iso' datatype='string' name='[country_iso]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+      <column caption='Dds Before Customs Batches' datatype='integer' name='[dds_before_customs_batches]' role='measure' type='quantitative' />
+      <column caption='Dds Before Customs Rate' datatype='real' hidden='true' name='[dds_before_customs_rate]' role='measure' type='quantitative' />
+      <column caption='High Risk Volume Kg' datatype='integer' hidden='true' name='[high_risk_volume_kg]' role='measure' type='quantitative' />
+      <column caption='High Risk Volume Share' datatype='real' hidden='true' name='[high_risk_volume_share]' role='measure' type='quantitative' />
+      <column caption='Plot Traceability' datatype='real' default-format='p0.0%' hidden='true' name='[plot_traceability]' role='measure' type='quantitative' />
+      <column caption='Traceable Volume Kg' datatype='integer' name='[traceable_volume_kg]' role='measure' type='quantitative' />
+      <column caption='Value At Risk Eur' datatype='integer' name='[value_at_risk_eur]' role='measure' type='quantitative' />
+      <column caption='Value Eur' datatype='integer' name='[value_eur]' role='measure' type='quantitative' />
+      <column caption='Volume Kg' datatype='integer' name='[volume_kg]' role='measure' type='quantitative' />
+      <column caption='Year' datatype='integer' name='[year]' role='dimension' type='quantitative' />
+      <column caption='Year Month' datatype='string' name='[year_month]' role='dimension' type='nominal' />
+      <column-instance column='[commodity]' derivation='None' name='[none:commodity:nk]' pivot='key' type='nominal' />
+      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
+        <connection access_mode='readonly' authentication='auth-none' author-locale='en_US' class='hyper' dbname='Data/Capstone_dashboard.twb Files/mart_kpi_monthly (analytics.hyper' default-settings='yes' schema='Extract' sslmode='' tablename='Extract' update-time='11/12/2026 01:35:53 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <refresh>
+            <refresh-event add-from-file-path='mart_kpi_monthly (analytics.mart_kpi_monthly) (eudr_capstone)' increment-value='%null%' refresh-type='create' rows-inserted='140' timestamp-start='2026-11-12 13:35:52.983' />
+          </refresh>
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>year_month</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[year_month]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>year_month</remote-alias>
+              <ordinal>0</ordinal>
+              <family>mart_kpi_monthly</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>70</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[mart_kpi_monthly (analytics.mart_kpi_monthly)_4D47CB9FB8A944CD9830F5384E7AF16D]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>year</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[year]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>year</remote-alias>
+              <ordinal>1</ordinal>
+              <family>mart_kpi_monthly</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>6</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[mart_kpi_monthly (analytics.mart_kpi_monthly)_4D47CB9FB8A944CD9830F5384E7AF16D]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>country_iso</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[country_iso]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>country_iso</remote-alias>
+              <ordinal>2</ordinal>
+              <family>mart_kpi_monthly</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[mart_kpi_monthly (analytics.mart_kpi_monthly)_4D47CB9FB8A944CD9830F5384E7AF16D]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>commodity</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[commodity]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>commodity</remote-alias>
+              <ordinal>3</ordinal>
+              <family>mart_kpi_monthly</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[mart_kpi_monthly (analytics.mart_kpi_monthly)_4D47CB9FB8A944CD9830F5384E7AF16D]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>batches</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[batches]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>batches</remote-alias>
+              <ordinal>4</ordinal>
+              <family>mart_kpi_monthly</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>88</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[mart_kpi_monthly (analytics.mart_kpi_monthly)_4D47CB9FB8A944CD9830F5384E7AF16D]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>volume_kg</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[volume_kg]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>volume_kg</remote-alias>
+              <ordinal>5</ordinal>
+              <family>mart_kpi_monthly</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>140</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[mart_kpi_monthly (analytics.mart_kpi_monthly)_4D47CB9FB8A944CD9830F5384E7AF16D]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>value_eur</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[value_eur]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>value_eur</remote-alias>
+              <ordinal>6</ordinal>
+              <family>mart_kpi_monthly</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>140</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[mart_kpi_monthly (analytics.mart_kpi_monthly)_4D47CB9FB8A944CD9830F5384E7AF16D]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>traceable_volume_kg</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[traceable_volume_kg]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>traceable_volume_kg</remote-alias>
+              <ordinal>7</ordinal>
+              <family>mart_kpi_monthly</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>140</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[mart_kpi_monthly (analytics.mart_kpi_monthly)_4D47CB9FB8A944CD9830F5384E7AF16D]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>high_risk_volume_kg</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[high_risk_volume_kg]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>high_risk_volume_kg</remote-alias>
+              <ordinal>8</ordinal>
+              <family>mart_kpi_monthly</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>140</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[mart_kpi_monthly (analytics.mart_kpi_monthly)_4D47CB9FB8A944CD9830F5384E7AF16D]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>dds_before_customs_batches</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[dds_before_customs_batches]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>dds_before_customs_batches</remote-alias>
+              <ordinal>9</ordinal>
+              <family>mart_kpi_monthly</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>108</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[mart_kpi_monthly (analytics.mart_kpi_monthly)_4D47CB9FB8A944CD9830F5384E7AF16D]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>value_at_risk_eur</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[value_at_risk_eur]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>value_at_risk_eur</remote-alias>
+              <ordinal>10</ordinal>
+              <family>mart_kpi_monthly</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>140</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[mart_kpi_monthly (analytics.mart_kpi_monthly)_4D47CB9FB8A944CD9830F5384E7AF16D]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+        <filter class='categorical' column='[Calculation_3477339229319174]' filter-group='2'>
+          <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+            <groupfilter function='member' level='[Calculation_3477339229319174]' member='&quot;Côte d&apos;Ivoire cocoa&quot;' />
+            <groupfilter function='member' level='[Calculation_3477339229319174]' member='&quot;Indonesia palm oil&quot;' />
+          </groupfilter>
+        </filter>
+        <filter class='categorical' column='[country_iso]' filter-group='2'>
+          <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+            <groupfilter function='member' level='[country_iso]' member='&quot;CIV&quot;' />
+            <groupfilter function='member' level='[country_iso]' member='&quot;IDN&quot;' />
+          </groupfilter>
+        </filter>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:commodity:nk]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;Cocoa&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Palm oil&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <date-options start-of-week='monday' />
+      <filter class='categorical' column='[Calculation_3477339229319174]' filter-group='2'>
+        <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+          <groupfilter function='member' level='[Calculation_3477339229319174]' member='&quot;Côte d&apos;Ivoire cocoa&quot;' />
+          <groupfilter function='member' level='[Calculation_3477339229319174]' member='&quot;Indonesia palm oil&quot;' />
+        </groupfilter>
+      </filter>
+      <filter class='categorical' column='[country_iso]' filter-group='2'>
+        <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+          <groupfilter function='member' level='[country_iso]' member='&quot;CIV&quot;' />
+          <groupfilter function='member' level='[country_iso]' member='&quot;IDN&quot;' />
+        </groupfilter>
+      </filter>
+      <object-graph>
+        <objects>
+          <object caption='mart_kpi_monthly' id='mart_kpi_monthly (analytics.mart_kpi_monthly)_4D47CB9FB8A944CD9830F5384E7AF16D'>
+            <properties context=''>
+              <relation connection='postgres.1jiay0f0exrh3v13mzrod182yws2' name='mart_kpi_monthly' table='[analytics].[mart_kpi_monthly]' type='table' />
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='mart_flows_region_year (analytics.mart_flows_region_year) (eudr_capstone)' inline='true' name='federated.1wv1s4v0jwwa2q118xt4k1w04e3z' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='localhost' name='postgres.163i8lf0pofpvg1efeuz30cfs2ci'>
+            <connection authentication='username-password' class='postgres' dbname='eudr_capstone' one-time-sql='' port='5432' server='localhost' username='aparnadixit' />
+          </named-connection>
+        </named-connections>
+        <relation connection='postgres.163i8lf0pofpvg1efeuz30cfs2ci' name='mart_flows_region_year' table='[analytics].[mart_flows_region_year]' type='table' />
+        <metadata-records>
+          <metadata-record class='column'>
+            <remote-name>country_iso</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[country_iso]</local-name>
+            <parent-name>[mart_flows_region_year]</parent-name>
+            <remote-alias>country_iso</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>2147483647</width>
+            <contains-null>true</contains-null>
+            <cast-to-local-type>true</cast-to-local-type>
+            <collation flag='0' name='LEN_RUS' />
+            <attributes>
+              <attribute datatype='string' name='TypeIsVarchar'>&quot;true&quot;</attribute>
+            </attributes>
+            <object-id>[mart_flows_region_year (analytics.mart_flows_region_year)_C6DAC31EA1BB4A8493CD5CC75DF8A52F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>commodity</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[commodity]</local-name>
+            <parent-name>[mart_flows_region_year]</parent-name>
+            <remote-alias>commodity</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>2147483647</width>
+            <contains-null>true</contains-null>
+            <cast-to-local-type>true</cast-to-local-type>
+            <collation flag='0' name='LEN_RUS' />
+            <attributes>
+              <attribute datatype='string' name='TypeIsVarchar'>&quot;true&quot;</attribute>
+            </attributes>
+            <object-id>[mart_flows_region_year (analytics.mart_flows_region_year)_C6DAC31EA1BB4A8493CD5CC75DF8A52F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>year</remote-name>
+            <remote-type>3</remote-type>
+            <local-name>[year]</local-name>
+            <parent-name>[mart_flows_region_year]</parent-name>
+            <remote-alias>year</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>10</precision>
+            <contains-null>true</contains-null>
+            <object-id>[mart_flows_region_year (analytics.mart_flows_region_year)_C6DAC31EA1BB4A8493CD5CC75DF8A52F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>region</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[region]</local-name>
+            <parent-name>[mart_flows_region_year]</parent-name>
+            <remote-alias>region</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>2147483647</width>
+            <contains-null>true</contains-null>
+            <cast-to-local-type>true</cast-to-local-type>
+            <collation flag='0' name='LEN_RUS' />
+            <attributes>
+              <attribute datatype='string' name='TypeIsVarchar'>&quot;true&quot;</attribute>
+            </attributes>
+            <object-id>[mart_flows_region_year (analytics.mart_flows_region_year)_C6DAC31EA1BB4A8493CD5CC75DF8A52F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>parent_region</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[parent_region]</local-name>
+            <parent-name>[mart_flows_region_year]</parent-name>
+            <remote-alias>parent_region</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>2147483647</width>
+            <contains-null>true</contains-null>
+            <cast-to-local-type>true</cast-to-local-type>
+            <collation flag='0' name='LEN_RUS' />
+            <attributes>
+              <attribute datatype='string' name='TypeIsVarchar'>&quot;true&quot;</attribute>
+            </attributes>
+            <object-id>[mart_flows_region_year (analytics.mart_flows_region_year)_C6DAC31EA1BB4A8493CD5CC75DF8A52F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>volume_t</remote-name>
+            <remote-type>131</remote-type>
+            <local-name>[volume_t]</local-name>
+            <parent-name>[mart_flows_region_year]</parent-name>
+            <remote-alias>volume_t</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>17</precision>
+            <contains-null>true</contains-null>
+            <object-id>[mart_flows_region_year (analytics.mart_flows_region_year)_C6DAC31EA1BB4A8493CD5CC75DF8A52F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>eu_share</remote-name>
+            <remote-type>131</remote-type>
+            <local-name>[eu_share]</local-name>
+            <parent-name>[mart_flows_region_year]</parent-name>
+            <remote-alias>eu_share</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>17</precision>
+            <contains-null>true</contains-null>
+            <object-id>[mart_flows_region_year (analytics.mart_flows_region_year)_C6DAC31EA1BB4A8493CD5CC75DF8A52F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>deforestation_ha</remote-name>
+            <remote-type>131</remote-type>
+            <local-name>[deforestation_ha]</local-name>
+            <parent-name>[mart_flows_region_year]</parent-name>
+            <remote-alias>deforestation_ha</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>17</precision>
+            <contains-null>true</contains-null>
+            <object-id>[mart_flows_region_year (analytics.mart_flows_region_year)_C6DAC31EA1BB4A8493CD5CC75DF8A52F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>is_mapped_region</remote-name>
+            <remote-type>11</remote-type>
+            <local-name>[is_mapped_region]</local-name>
+            <parent-name>[mart_flows_region_year]</parent-name>
+            <remote-alias>is_mapped_region</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>boolean</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[mart_flows_region_year (analytics.mart_flows_region_year)_C6DAC31EA1BB4A8493CD5CC75DF8A52F]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='mart_flows_region_year' datatype='table' name='[__tableau_internal_object_id__].[mart_flows_region_year (analytics.mart_flows_region_year)_C6DAC31EA1BB4A8493CD5CC75DF8A52F]' role='measure' type='quantitative' />
+      <column caption='Commodity' datatype='string' name='[commodity]' role='dimension' type='nominal' />
+      <column caption='Country Iso' datatype='string' name='[country_iso]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+      <column caption='Deforestation Ha' datatype='real' name='[deforestation_ha]' role='measure' type='quantitative' />
+      <column caption='Eu Share' datatype='real' name='[eu_share]' role='measure' type='quantitative' />
+      <column caption='Is Mapped Region' datatype='boolean' name='[is_mapped_region]' role='dimension' type='nominal' />
+      <column caption='Parent Region' datatype='string' name='[parent_region]' role='dimension' type='nominal' />
+      <column caption='Region' datatype='string' name='[region]' role='dimension' type='nominal' />
+      <column caption='Volume T' datatype='real' name='[volume_t]' role='measure' type='quantitative' />
+      <column caption='Year' datatype='integer' name='[year]' role='dimension' type='quantitative' />
+      <column-instance column='[is_mapped_region]' derivation='None' name='[none:is_mapped_region:nk]' pivot='key' type='nominal' />
+      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
+        <connection access_mode='readonly' authentication='auth-none' author-locale='en_US' class='hyper' dbname='Data/Capstone_dashboard.twb Files/mart_flows_region_year (analytics.hyper' default-settings='yes' schema='Extract' sslmode='' tablename='Extract' update-time='11/12/2026 11:22:39 AM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <refresh>
+            <refresh-event add-from-file-path='mart_flows_region_year (analytics.mart_flows_region_year) (eudr_capstone)' increment-value='%null%' refresh-type='create' rows-inserted='433' timestamp-start='2026-11-12 11:22:39.866' />
+          </refresh>
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>country_iso</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[country_iso]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>country_iso</remote-alias>
+              <ordinal>0</ordinal>
+              <family>mart_flows_region_year</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[mart_flows_region_year (analytics.mart_flows_region_year)_C6DAC31EA1BB4A8493CD5CC75DF8A52F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>commodity</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[commodity]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>commodity</remote-alias>
+              <ordinal>1</ordinal>
+              <family>mart_flows_region_year</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[mart_flows_region_year (analytics.mart_flows_region_year)_C6DAC31EA1BB4A8493CD5CC75DF8A52F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>year</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[year]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>year</remote-alias>
+              <ordinal>2</ordinal>
+              <family>mart_flows_region_year</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[mart_flows_region_year (analytics.mart_flows_region_year)_C6DAC31EA1BB4A8493CD5CC75DF8A52F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>region</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[region]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>region</remote-alias>
+              <ordinal>3</ordinal>
+              <family>mart_flows_region_year</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>92</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[mart_flows_region_year (analytics.mart_flows_region_year)_C6DAC31EA1BB4A8493CD5CC75DF8A52F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>parent_region</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[parent_region]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>parent_region</remote-alias>
+              <ordinal>4</ordinal>
+              <family>mart_flows_region_year</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>32</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[mart_flows_region_year (analytics.mart_flows_region_year)_C6DAC31EA1BB4A8493CD5CC75DF8A52F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>volume_t</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[volume_t]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>volume_t</remote-alias>
+              <ordinal>5</ordinal>
+              <family>mart_flows_region_year</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>426</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[mart_flows_region_year (analytics.mart_flows_region_year)_C6DAC31EA1BB4A8493CD5CC75DF8A52F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>eu_share</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[eu_share]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>eu_share</remote-alias>
+              <ordinal>6</ordinal>
+              <family>mart_flows_region_year</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>424</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[mart_flows_region_year (analytics.mart_flows_region_year)_C6DAC31EA1BB4A8493CD5CC75DF8A52F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>deforestation_ha</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[deforestation_ha]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>deforestation_ha</remote-alias>
+              <ordinal>7</ordinal>
+              <family>mart_flows_region_year</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>419</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[mart_flows_region_year (analytics.mart_flows_region_year)_C6DAC31EA1BB4A8493CD5CC75DF8A52F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>is_mapped_region</remote-name>
+              <remote-type>11</remote-type>
+              <local-name>[is_mapped_region]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>is_mapped_region</remote-alias>
+              <ordinal>8</ordinal>
+              <family>mart_flows_region_year</family>
+              <local-type>boolean</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[mart_flows_region_year (analytics.mart_flows_region_year)_C6DAC31EA1BB4A8493CD5CC75DF8A52F]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:is_mapped_region:nk]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>true</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>false</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <date-options start-of-week='monday' />
+      <object-graph>
+        <objects>
+          <object caption='mart_flows_region_year' id='mart_flows_region_year (analytics.mart_flows_region_year)_C6DAC31EA1BB4A8493CD5CC75DF8A52F'>
+            <properties context=''>
+              <relation connection='postgres.163i8lf0pofpvg1efeuz30cfs2ci' name='mart_flows_region_year' table='[analytics].[mart_flows_region_year]' type='table' />
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='DDS before customs'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontname='Tableau Medium'>&lt;Sheet Name&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='mart_kpi_monthly (analytics.mart_kpi_monthly) (eudr_capstone)' name='federated.0qpz1ga0pfdtr919zgy0n0n2d3z4' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0qpz1ga0pfdtr919zgy0n0n2d3z4'>
+            <column caption='Month' datatype='datetime' name='[Calculation_3477339209883649]' role='dimension' type='ordinal'>
+              <calculation class='tableau' formula='DATEPARSE(&apos;yyyy-MM&apos;, [year_month])' />
+            </column>
+            <column caption='DDS before customs' datatype='real' default-format='p0.0%' name='[Calculation_3477339210608644]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([dds_before_customs_batches]) / SUM([batches])' />
+            </column>
+            <column caption='Batches' datatype='integer' name='[batches]' role='measure' type='quantitative' />
+            <column caption='Commodity' datatype='string' name='[commodity]' role='dimension' type='nominal' />
+            <column caption='Country Iso' datatype='string' name='[country_iso]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+            <column caption='Dds Before Customs Batches' datatype='integer' name='[dds_before_customs_batches]' role='measure' type='quantitative' />
+            <column-instance column='[commodity]' derivation='None' name='[none:commodity:nk]' pivot='key' type='nominal' />
+            <column-instance column='[country_iso]' derivation='None' name='[none:country_iso:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calculation_3477339209883649]' derivation='Month-Trunc' name='[tmn:Calculation_3477339209883649:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_3477339210608644]' derivation='User' name='[usr:Calculation_3477339210608644:qk]' pivot='key' type='quantitative' />
+            <column caption='Year Month' datatype='string' name='[year_month]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0qpz1ga0pfdtr919zgy0n0n2d3z4].[none:commodity:nk]' filter-group='5'>
+            <groupfilter function='member' level='[none:commodity:nk]' member='&quot;Palm oil&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.0qpz1ga0pfdtr919zgy0n0n2d3z4].[none:country_iso:nk]' filter-group='7'>
+            <groupfilter function='member' level='[none:country_iso:nk]' member='&quot;IDN&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.0qpz1ga0pfdtr919zgy0n0n2d3z4].[none:commodity:nk]</column>
+            <column>[federated.0qpz1ga0pfdtr919zgy0n0n2d3z4].[none:country_iso:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.0qpz1ga0pfdtr919zgy0n0n2d3z4].[usr:Calculation_3477339210608644:qk]' scope='rows' value='' />
+            <format attr='title' class='0' field='[federated.0qpz1ga0pfdtr919zgy0n0n2d3z4].[tmn:Calculation_3477339209883649:qk]' scope='cols' value='' />
+            <encoding attr='space' class='0' field='[federated.0qpz1ga0pfdtr919zgy0n0n2d3z4].[usr:Calculation_3477339210608644:qk]' field-type='quantitative' major-origin='0.0' major-spacing='0.10000000000000001' scope='rows' type='space' />
+          </style-rule>
+          <style-rule element='dropline'>
+            <format attr='stroke-size' scope='cols' value='0' />
+            <format attr='line-visibility' scope='cols' value='off' />
+          </style-rule>
+          <style-rule element='refline'>
+            <format attr='stroke-size' scope='cols' value='0' />
+            <format attr='line-visibility' scope='cols' value='off' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' scope='cols' value='0' />
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-size' scope='cols' value='0' />
+            <format attr='line-visibility' scope='cols' value='off' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0qpz1ga0pfdtr919zgy0n0n2d3z4].[none:commodity:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.0qpz1ga0pfdtr919zgy0n0n2d3z4].[usr:Calculation_3477339210608644:qk]</rows>
+        <cols>[federated.0qpz1ga0pfdtr919zgy0n0n2d3z4].[tmn:Calculation_3477339209883649:qk]</cols>
+      </table>
+      <simple-id uuid='{BE6CB1F4-AE81-4486-BFF6-2DDB3F8E85BA}' />
+    </worksheet>
+    <worksheet name='Deforestation Sheet'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontname='Tableau Medium'>Deforestation by year (hectares)</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='eudr_capstone' name='federated.0aka5ri1fhw8gs1gt79p914cadbs' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0aka5ri1fhw8gs1gt79p914cadbs'>
+            <column caption='Commodity' datatype='string' name='[commodity]' role='dimension' type='nominal' />
+            <column caption='Deforestation Ha' datatype='real' default-format='n#,##0;-#,##0' name='[deforestation_ha]' role='measure' type='quantitative' />
+            <column-instance column='[commodity]' derivation='None' name='[none:commodity:nk]' pivot='key' type='nominal' />
+            <column-instance column='[year]' derivation='None' name='[none:year:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[year]' derivation='None' name='[none:year:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[deforestation_ha]' derivation='Sum' name='[sum:deforestation_ha:qk]' pivot='key' type='quantitative' />
+            <column caption='Year' datatype='integer' name='[year]' role='dimension' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[none:commodity:nk]' filter-group='6'>
+            <groupfilter function='member' level='[none:commodity:nk]' member='&quot;Cocoa&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='quantitative' column='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[none:year:qk]' included-values='in-range'>
+            <min>2021</min>
+            <max>2024</max>
+          </filter>
+          <slices>
+            <column>[federated.0aka5ri1fhw8gs1gt79p914cadbs].[none:commodity:nk]</column>
+            <column>[federated.0aka5ri1fhw8gs1gt79p914cadbs].[none:year:qk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[sum:deforestation_ha:qk]' scope='rows' value='Deforestation (hectares)' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[sum:deforestation_ha:qk]' value='n#,##0;-#,##0' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[none:commodity:nk]' />
+              <text column='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[sum:deforestation_ha:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0aka5ri1fhw8gs1gt79p914cadbs].[sum:deforestation_ha:qk]</rows>
+        <cols>[federated.0aka5ri1fhw8gs1gt79p914cadbs].[none:year:ok]</cols>
+      </table>
+      <simple-id uuid='{EBE2E415-A97B-4CB3-B827-68E6BF876232}' />
+    </worksheet>
+    <worksheet name='Deforestation by region'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontname='Tableau Medium'>Deforestation by region &lt;</run>
+            <run bold='true' fontname='Tableau Medium'>[federated.1wv1s4v0jwwa2q118xt4k1w04e3z].[none:year:ok]</run>
+            <run bold='true' fontname='Tableau Medium'>&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='mart_flows_region_year (analytics.mart_flows_region_year) (eudr_capstone)' name='federated.1wv1s4v0jwwa2q118xt4k1w04e3z' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1wv1s4v0jwwa2q118xt4k1w04e3z'>
+            <column caption='Commodity' datatype='string' name='[commodity]' role='dimension' type='nominal' />
+            <column caption='Deforestation Ha' datatype='real' name='[deforestation_ha]' role='measure' type='quantitative' />
+            <column caption='Is Mapped Region' datatype='boolean' name='[is_mapped_region]' role='dimension' type='nominal' />
+            <column-instance column='[commodity]' derivation='None' name='[none:commodity:nk]' pivot='key' type='nominal' />
+            <column-instance column='[is_mapped_region]' derivation='None' name='[none:is_mapped_region:nk]' pivot='key' type='nominal' />
+            <column-instance column='[region]' derivation='None' name='[none:region:nk]' pivot='key' type='nominal' />
+            <column-instance column='[year]' derivation='None' name='[none:year:ok]' pivot='key' type='ordinal' />
+            <column caption='Region' datatype='string' name='[region]' role='dimension' type='nominal' />
+            <column-instance column='[deforestation_ha]' derivation='Sum' name='[sum:deforestation_ha:qk]' pivot='key' type='quantitative' />
+            <column caption='Year' datatype='integer' name='[year]' role='dimension' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1wv1s4v0jwwa2q118xt4k1w04e3z].[none:commodity:nk]' context='true' filter-group='3'>
+            <groupfilter function='member' level='[none:commodity:nk]' member='&quot;Palm oil&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.1wv1s4v0jwwa2q118xt4k1w04e3z].[none:is_mapped_region:nk]'>
+            <groupfilter function='member' level='[none:is_mapped_region:nk]' member='true' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.1wv1s4v0jwwa2q118xt4k1w04e3z].[none:region:nk]'>
+            <groupfilter count='10' end='top' function='end' units='records' user:ui-marker='end' user:ui-top-by-field='true'>
+              <groupfilter direction='DESC' expression='SUM([deforestation_ha])' function='order' user:ui-marker='order'>
+                <groupfilter function='level-members' level='[none:region:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+              </groupfilter>
+            </groupfilter>
+          </filter>
+          <computed-sort column='[federated.1wv1s4v0jwwa2q118xt4k1w04e3z].[none:region:nk]' direction='DESC' using='[federated.1wv1s4v0jwwa2q118xt4k1w04e3z].[sum:deforestation_ha:qk]' />
+          <filter class='categorical' column='[federated.1wv1s4v0jwwa2q118xt4k1w04e3z].[none:year:ok]' context='true' filter-group='4'>
+            <groupfilter function='member' level='[none:year:ok]' member='2024' user:ui-domain='relevant' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.1wv1s4v0jwwa2q118xt4k1w04e3z].[none:commodity:nk]</column>
+            <column>[federated.1wv1s4v0jwwa2q118xt4k1w04e3z].[none:year:ok]</column>
+            <column>[federated.1wv1s4v0jwwa2q118xt4k1w04e3z].[none:region:nk]</column>
+            <column>[federated.1wv1s4v0jwwa2q118xt4k1w04e3z].[none:is_mapped_region:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.1wv1s4v0jwwa2q118xt4k1w04e3z].[sum:deforestation_ha:qk]' scope='cols' value='Deforestation (hectares)' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.1wv1s4v0jwwa2q118xt4k1w04e3z].[sum:deforestation_ha:qk]' value='n#,##0;-#,##0' />
+            <format attr='text-format' data-class='subtotal' field='[federated.1wv1s4v0jwwa2q118xt4k1w04e3z].[sum:deforestation_ha:qk]' value='n#,##0,K;-#,##0,K' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='text-format' field='[federated.1wv1s4v0jwwa2q118xt4k1w04e3z].[sum:deforestation_ha:qk]' value='n#,##0,K;-#,##0,K' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' scope='cols' value='0' />
+            <format attr='line-visibility' scope='cols' value='off' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.1wv1s4v0jwwa2q118xt4k1w04e3z].[sum:deforestation_ha:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1wv1s4v0jwwa2q118xt4k1w04e3z].[none:region:nk]</rows>
+        <cols>[federated.1wv1s4v0jwwa2q118xt4k1w04e3z].[sum:deforestation_ha:qk]</cols>
+      </table>
+      <simple-id uuid='{9147F612-13A8-44D6-B18B-93E73B4ECBED}' />
+    </worksheet>
+    <worksheet name='EU share of volume by year'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontname='Tableau Medium'>&lt;Sheet Name&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='eudr_capstone' name='federated.0aka5ri1fhw8gs1gt79p914cadbs' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0aka5ri1fhw8gs1gt79p914cadbs'>
+            <column caption='Commodity' datatype='string' name='[commodity]' role='dimension' type='nominal' />
+            <column caption='Eu Share' datatype='real' default-format='p0.0%' name='[eu_share]' role='measure' type='quantitative' />
+            <column-instance column='[commodity]' derivation='None' name='[none:commodity:nk]' pivot='key' type='nominal' />
+            <column-instance column='[year]' derivation='None' name='[none:year:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[eu_share]' derivation='Sum' name='[sum:eu_share:qk]' pivot='key' type='quantitative' />
+            <column caption='Year' datatype='integer' name='[year]' role='dimension' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[sum:eu_share:qk]' scope='rows' value='Eu share of volume' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[sum:eu_share:qk]' value='p0.0%' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='text-format' field='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[sum:eu_share:qk]' value='p0%' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Line' />
+            <encodings>
+              <color column='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[none:commodity:nk]' />
+              <text column='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[none:commodity:nk]' />
+              <text column='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[sum:eu_share:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0aka5ri1fhw8gs1gt79p914cadbs].[sum:eu_share:qk]</rows>
+        <cols>[federated.0aka5ri1fhw8gs1gt79p914cadbs].[none:year:ok]</cols>
+      </table>
+      <simple-id uuid='{98EE9509-408E-4914-A7D2-E4194A036AFC}' />
+    </worksheet>
+    <worksheet name='High risk share'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontname='Tableau Medium'>&lt;Sheet Name&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='mart_kpi_monthly (analytics.mart_kpi_monthly) (eudr_capstone)' name='federated.0qpz1ga0pfdtr919zgy0n0n2d3z4' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0qpz1ga0pfdtr919zgy0n0n2d3z4'>
+            <column caption='Month' datatype='datetime' name='[Calculation_3477339209883649]' role='dimension' type='ordinal'>
+              <calculation class='tableau' formula='DATEPARSE(&apos;yyyy-MM&apos;, [year_month])' />
+            </column>
+            <column caption='High-risk share' datatype='real' default-format='p0.0%' name='[Calculation_3477339210407939]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([high_risk_volume_kg]) / SUM([volume_kg])' />
+            </column>
+            <column caption='Commodity' datatype='string' name='[commodity]' role='dimension' type='nominal' />
+            <column caption='Country Iso' datatype='string' name='[country_iso]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+            <column caption='High Risk Volume Kg' datatype='integer' hidden='true' name='[high_risk_volume_kg]' role='measure' type='quantitative' />
+            <column-instance column='[commodity]' derivation='None' name='[none:commodity:nk]' pivot='key' type='nominal' />
+            <column-instance column='[country_iso]' derivation='None' name='[none:country_iso:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calculation_3477339209883649]' derivation='Month-Trunc' name='[tmn:Calculation_3477339209883649:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_3477339210407939]' derivation='User' name='[usr:Calculation_3477339210407939:qk]' pivot='key' type='quantitative' />
+            <column caption='Volume Kg' datatype='integer' name='[volume_kg]' role='measure' type='quantitative' />
+            <column caption='Year Month' datatype='string' name='[year_month]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0qpz1ga0pfdtr919zgy0n0n2d3z4].[none:commodity:nk]' filter-group='5'>
+            <groupfilter function='member' level='[none:commodity:nk]' member='&quot;Palm oil&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.0qpz1ga0pfdtr919zgy0n0n2d3z4].[none:country_iso:nk]' filter-group='7'>
+            <groupfilter function='member' level='[none:country_iso:nk]' member='&quot;IDN&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.0qpz1ga0pfdtr919zgy0n0n2d3z4].[none:commodity:nk]</column>
+            <column>[federated.0qpz1ga0pfdtr919zgy0n0n2d3z4].[none:country_iso:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.0qpz1ga0pfdtr919zgy0n0n2d3z4].[tmn:Calculation_3477339209883649:qk]' scope='cols' value='' />
+            <format attr='title' class='0' field='[federated.0qpz1ga0pfdtr919zgy0n0n2d3z4].[usr:Calculation_3477339210407939:qk]' scope='rows' value='' />
+            <encoding attr='space' class='0' field='[federated.0qpz1ga0pfdtr919zgy0n0n2d3z4].[usr:Calculation_3477339210407939:qk]' field-type='quantitative' major-origin='0.0' major-spacing='0.10000000000000001' scope='rows' type='space' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0qpz1ga0pfdtr919zgy0n0n2d3z4].[none:commodity:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.0qpz1ga0pfdtr919zgy0n0n2d3z4].[usr:Calculation_3477339210407939:qk]</rows>
+        <cols>[federated.0qpz1ga0pfdtr919zgy0n0n2d3z4].[tmn:Calculation_3477339209883649:qk]</cols>
+      </table>
+      <simple-id uuid='{159EE7D2-25A8-4EFB-863B-6AB4D731836F}' />
+    </worksheet>
+    <worksheet name='Market Sheet'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontname='Tableau Medium'>EU share and unknown origin share</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='eudr_capstone' name='federated.0aka5ri1fhw8gs1gt79p914cadbs' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0aka5ri1fhw8gs1gt79p914cadbs'>
+            <column caption='Commodity' datatype='string' name='[commodity]' role='dimension' type='nominal' />
+            <column caption='Eu Share' datatype='real' default-format='p0.0%' name='[eu_share]' role='measure' type='quantitative' />
+            <column-instance column='[commodity]' derivation='None' name='[none:commodity:nk]' pivot='key' type='nominal' />
+            <column-instance column='[year]' derivation='None' name='[none:year:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[year]' derivation='None' name='[none:year:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[eu_share]' derivation='Sum' name='[sum:eu_share:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[unknown_origin_share]' derivation='Sum' name='[sum:unknown_origin_share:qk]' pivot='key' type='quantitative' />
+            <column caption='Unknown Origin Share' datatype='real' default-format='p0.0%' name='[unknown_origin_share]' role='measure' type='quantitative' />
+            <column caption='Year' datatype='integer' name='[year]' role='dimension' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[none:commodity:nk]' filter-group='6'>
+            <groupfilter function='member' level='[none:commodity:nk]' member='&quot;Cocoa&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='quantitative' column='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[none:year:qk]' included-values='in-range'>
+            <min>2021</min>
+            <max>2024</max>
+          </filter>
+          <slices>
+            <column>[federated.0aka5ri1fhw8gs1gt79p914cadbs].[none:commodity:nk]</column>
+            <column>[federated.0aka5ri1fhw8gs1gt79p914cadbs].[none:year:qk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[sum:unknown_origin_share:qk]' field-type='quantitative' major-origin='0.0' major-spacing='0.10000000000000001' scope='rows' type='space' />
+            <encoding attr='space' class='0' field='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[sum:eu_share:qk]' field-type='quantitative' major-origin='0.0' major-spacing='0.10000000000000001' scope='rows' type='space' />
+            <format attr='title' class='0' field='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[sum:eu_share:qk]' scope='rows' value='EU Share' />
+            <format attr='title' class='0' field='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[sum:unknown_origin_share:qk]' scope='rows' value='Unknown origin share' />
+            <format attr='tick-color' value='#00000000' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='text-format' field='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[sum:eu_share:qk]' value='p0%' />
+            <format attr='text-format' field='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[sum:unknown_origin_share:qk]' value='p0%' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+          <style-rule element='dropline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='refline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Line' />
+            <encodings>
+              <color column='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[none:commodity:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='cell'>
+                <format attr='vertical-align' value='top' />
+                <format attr='text-align' value='center' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='false' />
+              </style-rule>
+            </style>
+          </pane>
+          <pane id='1' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[sum:eu_share:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Line' />
+            <encodings>
+              <color column='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[none:commodity:nk]' />
+              <text column='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[sum:eu_share:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='cell'>
+                <format attr='vertical-align' value='top' />
+                <format attr='text-align' value='center' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+              <style-rule element='trendline'>
+                <format attr='stroke-size' value='0' />
+                <format attr='line-visibility' value='off' />
+              </style-rule>
+            </style>
+          </pane>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[sum:unknown_origin_share:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Line' />
+            <encodings>
+              <color column='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[none:commodity:nk]' />
+              <text column='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[sum:unknown_origin_share:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='cell'>
+                <format attr='vertical-align' value='top' />
+                <format attr='text-align' value='center' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+              <style-rule element='trendline'>
+                <format attr='stroke-size' value='0' />
+                <format attr='line-visibility' value='off' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>([federated.0aka5ri1fhw8gs1gt79p914cadbs].[sum:eu_share:qk] + [federated.0aka5ri1fhw8gs1gt79p914cadbs].[sum:unknown_origin_share:qk])</rows>
+        <cols>[federated.0aka5ri1fhw8gs1gt79p914cadbs].[none:year:ok]</cols>
+      </table>
+      <simple-id uuid='{8D46B38D-177A-4359-BBCA-94FAF21B831A}' />
+    </worksheet>
+    <worksheet name='Plot traceability'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontname='Tableau Medium'>&lt;Sheet Name&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='mart_kpi_monthly (analytics.mart_kpi_monthly) (eudr_capstone)' name='federated.0qpz1ga0pfdtr919zgy0n0n2d3z4' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0qpz1ga0pfdtr919zgy0n0n2d3z4'>
+            <column caption='Month' datatype='datetime' name='[Calculation_3477339209883649]' role='dimension' type='ordinal'>
+              <calculation class='tableau' formula='DATEPARSE(&apos;yyyy-MM&apos;, [year_month])' />
+            </column>
+            <column caption='Plot traceability' datatype='real' default-format='p0.0%' name='[Calculation_3477339210084354]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([traceable_volume_kg]) / SUM([volume_kg])' />
+            </column>
+            <column caption='Commodity' datatype='string' name='[commodity]' role='dimension' type='nominal' />
+            <column caption='Country Iso' datatype='string' name='[country_iso]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+            <column-instance column='[commodity]' derivation='None' name='[none:commodity:nk]' pivot='key' type='nominal' />
+            <column-instance column='[country_iso]' derivation='None' name='[none:country_iso:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calculation_3477339209883649]' derivation='Month-Trunc' name='[tmn:Calculation_3477339209883649:qk]' pivot='key' type='quantitative' />
+            <column caption='Traceable Volume Kg' datatype='integer' name='[traceable_volume_kg]' role='measure' type='quantitative' />
+            <column-instance column='[Calculation_3477339210084354]' derivation='User' name='[usr:Calculation_3477339210084354:qk]' pivot='key' type='quantitative' />
+            <column caption='Volume Kg' datatype='integer' name='[volume_kg]' role='measure' type='quantitative' />
+            <column caption='Year Month' datatype='string' name='[year_month]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0qpz1ga0pfdtr919zgy0n0n2d3z4].[none:commodity:nk]' filter-group='5'>
+            <groupfilter function='member' level='[none:commodity:nk]' member='&quot;Palm oil&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.0qpz1ga0pfdtr919zgy0n0n2d3z4].[none:country_iso:nk]' filter-group='7'>
+            <groupfilter function='member' level='[none:country_iso:nk]' member='&quot;IDN&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.0qpz1ga0pfdtr919zgy0n0n2d3z4].[none:commodity:nk]</column>
+            <column>[federated.0qpz1ga0pfdtr919zgy0n0n2d3z4].[none:country_iso:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.0qpz1ga0pfdtr919zgy0n0n2d3z4].[tmn:Calculation_3477339209883649:qk]' scope='cols' value='' />
+            <format attr='title' class='0' field='[federated.0qpz1ga0pfdtr919zgy0n0n2d3z4].[usr:Calculation_3477339210084354:qk]' scope='rows' value='' />
+            <encoding attr='space' class='0' field='[federated.0qpz1ga0pfdtr919zgy0n0n2d3z4].[usr:Calculation_3477339210084354:qk]' field-type='quantitative' major-origin='0.0' major-spacing='0.10000000000000001' scope='rows' type='space' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0qpz1ga0pfdtr919zgy0n0n2d3z4].[none:commodity:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.0qpz1ga0pfdtr919zgy0n0n2d3z4].[usr:Calculation_3477339210084354:qk]</rows>
+        <cols>[federated.0qpz1ga0pfdtr919zgy0n0n2d3z4].[tmn:Calculation_3477339209883649:qk]</cols>
+      </table>
+      <simple-id uuid='{42A1E10E-C3CC-4A46-AE71-46E4793EDD40}' />
+    </worksheet>
+    <worksheet name='Readiness Sheet'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontname='Tableau Medium'>Company readiness by year</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='eudr_capstone' name='federated.0aka5ri1fhw8gs1gt79p914cadbs' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0aka5ri1fhw8gs1gt79p914cadbs'>
+            <column caption='Commodity' datatype='string' name='[commodity]' role='dimension' type='nominal' />
+            <column caption='Dds Before Customs Rate' datatype='real' default-format='p0%' name='[dds_before_customs_rate]' role='measure' type='quantitative' />
+            <column caption='High Risk Volume Share' datatype='real' default-format='p0%' name='[high_risk_volume_share]' role='measure' type='quantitative' />
+            <column-instance column='[commodity]' derivation='None' name='[none:commodity:nk]' pivot='key' type='nominal' />
+            <column-instance column='[year]' derivation='None' name='[none:year:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[year]' derivation='None' name='[none:year:qk]' pivot='key' type='quantitative' />
+            <column caption='Plot Traceability' datatype='real' default-format='p0%' name='[plot_traceability]' role='measure' type='quantitative' />
+            <column-instance column='[dds_before_customs_rate]' derivation='Sum' name='[sum:dds_before_customs_rate:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[high_risk_volume_share]' derivation='Sum' name='[sum:high_risk_volume_share:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[plot_traceability]' derivation='Sum' name='[sum:plot_traceability:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[value_at_risk_eur]' derivation='Sum' name='[sum:value_at_risk_eur:qk]' pivot='key' type='quantitative' />
+            <column caption='Value At Risk Eur' datatype='real' default-format='c&quot;€&quot;#,##0,,M;-&quot;€&quot;#,##0,,M' name='[value_at_risk_eur]' role='measure' type='quantitative' />
+            <column caption='Year' datatype='integer' name='[year]' role='dimension' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[none:commodity:nk]' filter-group='6'>
+            <groupfilter function='member' level='[none:commodity:nk]' member='&quot;Cocoa&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='quantitative' column='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[none:year:qk]' included-values='in-range'>
+            <min>2021</min>
+            <max>2024</max>
+          </filter>
+          <slices>
+            <column>[federated.0aka5ri1fhw8gs1gt79p914cadbs].[none:year:qk]</column>
+            <column>[federated.0aka5ri1fhw8gs1gt79p914cadbs].[none:commodity:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[sum:plot_traceability:qk]' field-type='quantitative' major-origin='0.0' major-spacing='0.25' max='1.0' min='0.0' minor-origin='0.0' minor-show='false' minor-spacing='0.01' range-type='fixed' scope='rows' type='space' />
+            <encoding attr='space' class='0' field='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[sum:high_risk_volume_share:qk]' field-type='quantitative' major-origin='0.0' major-spacing='0.25' max='1.0' min='0.0' minor-origin='0.0' minor-show='false' minor-spacing='0.01' range-type='fixed' scope='rows' type='space' />
+            <encoding attr='space' class='0' field='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[sum:dds_before_customs_rate:qk]' field-type='quantitative' major-origin='0.0' major-spacing='0.25' max='1.0' min='0.0' minor-origin='0.0' minor-show='false' minor-spacing='0.01' range-type='fixed' scope='rows' type='space' />
+            <encoding attr='space' class='0' field='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[sum:value_at_risk_eur:qk]' field-type='quantitative' major-origin='0.0' major-spacing='100000000.0' scope='rows' type='space' />
+            <format attr='title' class='0' field='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[sum:value_at_risk_eur:qk]' scope='rows' value='Value At Risk Eur(€)' />
+            <format attr='title' class='0' field='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[sum:dds_before_customs_rate:qk]' scope='rows' value='DDS filed before customs' />
+            <format attr='title' class='0' field='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[sum:high_risk_volume_share:qk]' scope='rows' value='High-risk volume share' />
+            <format attr='title' class='0' field='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[sum:plot_traceability:qk]' scope='rows' value='Plot traceability' />
+            <format attr='tick-color' value='#00000000' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='border-width' data-class='total' value='0' />
+            <format attr='border-style' data-class='total' value='none' />
+          </style-rule>
+          <style-rule element='pane'>
+            <format attr='border-width' data-class='total' value='0' />
+            <format attr='border-style' data-class='total' value='none' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+          <style-rule element='dropline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='refline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='header-div'>
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+            <format attr='stroke-size' scope='cols' value='0' />
+            <format attr='line-visibility' scope='cols' value='off' />
+          </style-rule>
+          <style-rule element='quick-filter'>
+            <format attr='title' field='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[none:commodity:nk]' value='Commodity (applies to all charts)'>
+              <formatted-text>
+                <run>Commodity (applies to all charts)</run>
+              </formatted-text>
+            </format>
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[none:commodity:nk]' />
+            </encodings>
+          </pane>
+          <pane id='1' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[sum:plot_traceability:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[none:commodity:nk]' />
+              <text column='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[sum:plot_traceability:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[sum:high_risk_volume_share:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[none:commodity:nk]' />
+              <text column='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[sum:high_risk_volume_share:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+              <style-rule element='trendline'>
+                <format attr='stroke-size' value='0' />
+                <format attr='line-visibility' value='off' />
+              </style-rule>
+            </style>
+          </pane>
+          <pane id='3' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[sum:dds_before_customs_rate:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[none:commodity:nk]' />
+              <text column='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[sum:dds_before_customs_rate:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+          <pane id='4' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[sum:value_at_risk_eur:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[none:commodity:nk]' />
+              <text column='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[sum:value_at_risk_eur:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>([federated.0aka5ri1fhw8gs1gt79p914cadbs].[sum:plot_traceability:qk] + ([federated.0aka5ri1fhw8gs1gt79p914cadbs].[sum:high_risk_volume_share:qk] + ([federated.0aka5ri1fhw8gs1gt79p914cadbs].[sum:dds_before_customs_rate:qk] + [federated.0aka5ri1fhw8gs1gt79p914cadbs].[sum:value_at_risk_eur:qk])))</rows>
+        <cols>[federated.0aka5ri1fhw8gs1gt79p914cadbs].[none:year:ok]</cols>
+      </table>
+      <simple-id uuid='{737CFB89-001D-4FC2-82B0-83714E73031B}' />
+    </worksheet>
+    <worksheet name='Top regions by volume'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontname='Tableau Medium'>&lt;Sheet Name&gt; &lt;</run>
+            <run bold='true' fontname='Tableau Medium'>[federated.1wv1s4v0jwwa2q118xt4k1w04e3z].[none:year:ok]</run>
+            <run bold='true' fontname='Tableau Medium'>&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='mart_flows_region_year (analytics.mart_flows_region_year) (eudr_capstone)' name='federated.1wv1s4v0jwwa2q118xt4k1w04e3z' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1wv1s4v0jwwa2q118xt4k1w04e3z'>
+            <column caption='Commodity' datatype='string' name='[commodity]' role='dimension' type='nominal' />
+            <column caption='Is Mapped Region' datatype='boolean' name='[is_mapped_region]' role='dimension' type='nominal' />
+            <column-instance column='[commodity]' derivation='None' name='[none:commodity:nk]' pivot='key' type='nominal' />
+            <column-instance column='[is_mapped_region]' derivation='None' name='[none:is_mapped_region:nk]' pivot='key' type='nominal' />
+            <column-instance column='[region]' derivation='None' name='[none:region:nk]' pivot='key' type='nominal' />
+            <column-instance column='[year]' derivation='None' name='[none:year:ok]' pivot='key' type='ordinal' />
+            <column caption='Region' datatype='string' name='[region]' role='dimension' type='nominal' />
+            <column-instance column='[volume_t]' derivation='Sum' name='[sum:volume_t:qk]' pivot='key' type='quantitative' />
+            <column caption='Volume T' datatype='real' name='[volume_t]' role='measure' type='quantitative' />
+            <column caption='Year' datatype='integer' name='[year]' role='dimension' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1wv1s4v0jwwa2q118xt4k1w04e3z].[none:commodity:nk]' context='true' filter-group='3'>
+            <groupfilter function='member' level='[none:commodity:nk]' member='&quot;Palm oil&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.1wv1s4v0jwwa2q118xt4k1w04e3z].[none:region:nk]'>
+            <groupfilter count='10' end='top' function='end' units='records' user:ui-marker='end' user:ui-top-by-field='true'>
+              <groupfilter direction='DESC' expression='SUM([volume_t])' function='order' user:ui-marker='order'>
+                <groupfilter function='level-members' level='[none:region:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+              </groupfilter>
+            </groupfilter>
+          </filter>
+          <computed-sort column='[federated.1wv1s4v0jwwa2q118xt4k1w04e3z].[none:region:nk]' direction='DESC' using='[federated.1wv1s4v0jwwa2q118xt4k1w04e3z].[sum:volume_t:qk]' />
+          <filter class='categorical' column='[federated.1wv1s4v0jwwa2q118xt4k1w04e3z].[none:year:ok]' context='true' filter-group='4'>
+            <groupfilter function='member' level='[none:year:ok]' member='2024' user:ui-domain='relevant' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.1wv1s4v0jwwa2q118xt4k1w04e3z].[none:commodity:nk]</column>
+            <column>[federated.1wv1s4v0jwwa2q118xt4k1w04e3z].[none:year:ok]</column>
+            <column>[federated.1wv1s4v0jwwa2q118xt4k1w04e3z].[none:region:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.1wv1s4v0jwwa2q118xt4k1w04e3z].[sum:volume_t:qk]' scope='cols' value='Volume (tonnes)' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.1wv1s4v0jwwa2q118xt4k1w04e3z].[sum:volume_t:qk]' value='n#,##0,,.0M;-#,##0,,.0M' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='text-format' field='[federated.1wv1s4v0jwwa2q118xt4k1w04e3z].[sum:volume_t:qk]' value='n#,##0,K;-#,##0,K' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' scope='cols' value='0' />
+            <format attr='line-visibility' scope='cols' value='off' />
+          </style-rule>
+          <style-rule element='legend-title-text'>
+            <format attr='color' field='[federated.1wv1s4v0jwwa2q118xt4k1w04e3z].[none:is_mapped_region:nk]' value='Has deforestation record'>
+              <formatted-text>
+                <run>Has deforestation record</run>
+              </formatted-text>
+            </format>
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.1wv1s4v0jwwa2q118xt4k1w04e3z].[none:is_mapped_region:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='false' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1wv1s4v0jwwa2q118xt4k1w04e3z].[none:region:nk]</rows>
+        <cols>[federated.1wv1s4v0jwwa2q118xt4k1w04e3z].[sum:volume_t:qk]</cols>
+      </table>
+      <simple-id uuid='{B2211686-7BB8-495C-8F7B-28E0BA4DA162}' />
+    </worksheet>
+    <worksheet name='Unknown origin share'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#000000' fontname='Tableau Medium'>&lt;Sheet Name&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='eudr_capstone' name='federated.0aka5ri1fhw8gs1gt79p914cadbs' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0aka5ri1fhw8gs1gt79p914cadbs'>
+            <column caption='Commodity' datatype='string' name='[commodity]' role='dimension' type='nominal' />
+            <column-instance column='[commodity]' derivation='None' name='[none:commodity:nk]' pivot='key' type='nominal' />
+            <column-instance column='[year]' derivation='None' name='[none:year:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[unknown_origin_share]' derivation='Sum' name='[sum:unknown_origin_share:qk]' pivot='key' type='quantitative' />
+            <column caption='Unknown Origin Share' datatype='real' default-format='p0.0%' name='[unknown_origin_share]' role='measure' type='quantitative' />
+            <column caption='Year' datatype='integer' name='[year]' role='dimension' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[sum:unknown_origin_share:qk]' scope='rows' value='' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[sum:unknown_origin_share:qk]' value='p0.0%' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='text-format' field='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[sum:unknown_origin_share:qk]' value='p0%' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+          <style-rule element='dropline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='refline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Line' />
+            <encodings>
+              <color column='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[none:commodity:nk]' />
+              <text column='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[sum:unknown_origin_share:qk]' />
+              <text column='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[none:commodity:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+              <style-rule element='trendline'>
+                <format attr='stroke-size' value='0' />
+                <format attr='line-visibility' value='off' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0aka5ri1fhw8gs1gt79p914cadbs].[sum:unknown_origin_share:qk]</rows>
+        <cols>[federated.0aka5ri1fhw8gs1gt79p914cadbs].[none:year:ok]</cols>
+      </table>
+      <simple-id uuid='{EE21BEDE-753C-44AF-AFBE-67B30BEB0C48}' />
+    </worksheet>
+    <worksheet name='Value at risk'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontname='Tableau Medium'>&lt;Sheet Name&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='mart_kpi_monthly (analytics.mart_kpi_monthly) (eudr_capstone)' name='federated.0qpz1ga0pfdtr919zgy0n0n2d3z4' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0qpz1ga0pfdtr919zgy0n0n2d3z4'>
+            <column caption='Month' datatype='datetime' name='[Calculation_3477339209883649]' role='dimension' type='ordinal'>
+              <calculation class='tableau' formula='DATEPARSE(&apos;yyyy-MM&apos;, [year_month])' />
+            </column>
+            <column caption='Commodity' datatype='string' name='[commodity]' role='dimension' type='nominal' />
+            <column caption='Country Iso' datatype='string' name='[country_iso]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+            <column-instance column='[commodity]' derivation='None' name='[none:commodity:nk]' pivot='key' type='nominal' />
+            <column-instance column='[country_iso]' derivation='None' name='[none:country_iso:nk]' pivot='key' type='nominal' />
+            <column-instance column='[value_at_risk_eur]' derivation='Sum' name='[sum:value_at_risk_eur:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_3477339209883649]' derivation='Month-Trunc' name='[tmn:Calculation_3477339209883649:qk]' pivot='key' type='quantitative' />
+            <column caption='Value At Risk Eur' datatype='integer' name='[value_at_risk_eur]' role='measure' type='quantitative' />
+            <column caption='Year Month' datatype='string' name='[year_month]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0qpz1ga0pfdtr919zgy0n0n2d3z4].[none:commodity:nk]' filter-group='5'>
+            <groupfilter function='member' level='[none:commodity:nk]' member='&quot;Palm oil&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.0qpz1ga0pfdtr919zgy0n0n2d3z4].[none:country_iso:nk]' filter-group='7'>
+            <groupfilter function='member' level='[none:country_iso:nk]' member='&quot;IDN&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.0qpz1ga0pfdtr919zgy0n0n2d3z4].[none:commodity:nk]</column>
+            <column>[federated.0qpz1ga0pfdtr919zgy0n0n2d3z4].[none:country_iso:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.0qpz1ga0pfdtr919zgy0n0n2d3z4].[sum:value_at_risk_eur:qk]' scope='rows' value='' />
+            <format attr='title' class='0' field='[federated.0qpz1ga0pfdtr919zgy0n0n2d3z4].[tmn:Calculation_3477339209883649:qk]' scope='cols' value='' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='text-format' field='[federated.0qpz1ga0pfdtr919zgy0n0n2d3z4].[sum:value_at_risk_eur:qk]' value='c&quot;€&quot;#,##0,,M;-&quot;€&quot;#,##0,,M' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0qpz1ga0pfdtr919zgy0n0n2d3z4].[none:commodity:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.0qpz1ga0pfdtr919zgy0n0n2d3z4].[sum:value_at_risk_eur:qk]</rows>
+        <cols>[federated.0qpz1ga0pfdtr919zgy0n0n2d3z4].[tmn:Calculation_3477339209883649:qk]</cols>
+      </table>
+      <simple-id uuid='{059CC195-1DE1-4AF8-807A-99A8DDEF24BA}' />
+    </worksheet>
+    <worksheet name='Volume per commodity'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontname='Tableau Medium'>&lt;Sheet Name&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='eudr_capstone' name='federated.0aka5ri1fhw8gs1gt79p914cadbs' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0aka5ri1fhw8gs1gt79p914cadbs'>
+            <column caption='Commodity' datatype='string' name='[commodity]' role='dimension' type='nominal' />
+            <column-instance column='[commodity]' derivation='None' name='[none:commodity:nk]' pivot='key' type='nominal' />
+            <column-instance column='[year]' derivation='None' name='[none:year:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[volume_t]' derivation='Sum' name='[sum:volume_t:qk]' pivot='key' type='quantitative' />
+            <column caption='Volume T' datatype='real' name='[volume_t]' role='measure' type='quantitative' />
+            <column caption='Year' datatype='integer' name='[year]' role='dimension' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[none:commodity:nk]'>
+            <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter function='member' level='[none:commodity:nk]' member='&quot;Cocoa&quot;' />
+              <groupfilter function='member' level='[none:commodity:nk]' member='&quot;Palm oil&quot;' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.0aka5ri1fhw8gs1gt79p914cadbs].[none:commodity:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[sum:volume_t:qk]' field-type='quantitative' range-type='independent' scope='rows' type='space' />
+            <format attr='title' class='0' field='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[sum:volume_t:qk]' scope='rows' value='' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='width' field='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[none:year:ok]' value='99' />
+            <format attr='text-format' field='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[sum:volume_t:qk]' value='n#,##0,,.0M;-#,##0,,.0M' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='text-format' field='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[sum:volume_t:qk]' value='n#,##0,,M;-#,##0,,M' />
+            <format attr='display' field='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[none:commodity:nk]' value='false' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Line' />
+            <encodings>
+              <color column='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[none:commodity:nk]' />
+              <text column='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[none:commodity:nk]' />
+              <text column='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[sum:volume_t:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>([federated.0aka5ri1fhw8gs1gt79p914cadbs].[none:commodity:nk] * [federated.0aka5ri1fhw8gs1gt79p914cadbs].[sum:volume_t:qk])</rows>
+        <cols>[federated.0aka5ri1fhw8gs1gt79p914cadbs].[none:year:ok]</cols>
+      </table>
+      <simple-id uuid='{A8F94370-AAB0-4E85-88E7-372AA6256ACF}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Bridge'>
+      <style />
+      <size maxheight='800' maxwidth='1200' minheight='800' minwidth='1200' sizing-mode='fixed' />
+      <datasources>
+        <datasource caption='eudr_capstone' name='federated.0aka5ri1fhw8gs1gt79p914cadbs' />
+      </datasources>
+      <datasource-dependencies datasource='federated.0aka5ri1fhw8gs1gt79p914cadbs'>
+        <column caption='Commodity' datatype='string' name='[commodity]' role='dimension' type='nominal' />
+        <column-instance column='[commodity]' derivation='None' name='[none:commodity:nk]' pivot='key' type='nominal' />
+      </datasource-dependencies>
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='82098' id='7' param='horz' type-v2='layout-flow' w='71166' x='28167' y='9027'>
+            <zone h='82098' id='5' type-v2='layout-basic' w='57833' x='28167' y='9027'>
+              <zone h='82098' id='3' name='Readiness Sheet' w='27167' x='58833' y='9027'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='10' />
+                  <format attr='padding' value='3' />
+                  <format attr='background-color' value='#f5f5f5' />
+                </zone-style>
+              </zone>
+              <zone h='82098' id='9' name='Market Sheet' w='30666' x='28167' y='9027'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='10' />
+                  <format attr='padding' value='3' />
+                  <format attr='background-color' value='#f5f5f5' />
+                </zone-style>
+              </zone>
+            </zone>
+            <zone fixed-size='160' h='82098' id='6' is-fixed='true' param='vert' type-v2='layout-flow' w='13333' x='86000' y='9027'>
+              <zone fixed-size='131' h='17375' id='8' is-fixed='true' mode='radiolist' name='Readiness Sheet' param='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[none:commodity:nk]' show-all='false' type-v2='filter' w='13333' x='86000' y='9027'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+            </zone>
+          </zone>
+          <zone h='82098' id='11' name='Deforestation Sheet' w='27500' x='667' y='9027'>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='10' />
+              <format attr='padding' value='3' />
+              <format attr='background-color' value='#f5f5f5' />
+            </zone-style>
+          </zone>
+          <zone forceUpdate='true' h='8027' id='12' type-v2='text' w='98666' x='667' y='1000'>
+            <formatted-text>
+              <run bold='true' fontalignment='1' fontname='Tableau Bold' fontsize='26'>Market exposure and company readiness</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='10' />
+              <format attr='padding' value='5' />
+            </zone-style>
+          </zone>
+          <zone forceUpdate='true' h='7875' id='13' type-v2='text' w='98666' x='667' y='91125'>
+            <formatted-text>
+              <run fontcolor='#000000' fontname='Benton Sans Book'>Market data (Trase) and company data are linked only at country, commodity and year, for Côte d’Ivoire cocoa and Indonesia palm oil, 2021–2024. </run>
+              <run>Æ&#10;</run>
+              <run fontcolor='#000000' fontname='Benton Sans Book'>The comparison shows context, not cause. Company data is synthetic. Deforestation is all-cause.</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='10' />
+              <format attr='padding' value='5' />
+            </zone-style>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#444444' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='1100' minheight='1100' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='39' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98000' id='38' param='vert' type-v2='layout-flow' w='98666' x='667' y='1000'>
+                <zone forceUpdate='true' h='8027' id='12' type-v2='text' w='98666' x='667' y='1000'>
+                  <formatted-text>
+                    <run bold='true' fontalignment='1' fontname='Tableau Bold' fontsize='26'>Market exposure and company readiness</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='82098' id='11' is-fixed='true' name='Deforestation Sheet' w='27500' x='667' y='9027'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#f5f5f5' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='82098' id='9' is-fixed='true' name='Market Sheet' w='30666' x='28167' y='9027'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#f5f5f5' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='131' h='17375' id='8' mode='dropdown' name='Readiness Sheet' param='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[none:commodity:nk]' show-all='false' type-v2='filter' w='13333' x='86000' y='9027'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='82098' id='3' is-fixed='true' name='Readiness Sheet' w='27167' x='58833' y='9027'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#f5f5f5' />
+                  </zone-style>
+                </zone>
+                <zone forceUpdate='true' h='7875' id='13' type-v2='text' w='98666' x='667' y='91125'>
+                  <formatted-text>
+                    <run fontcolor='#000000' fontname='Benton Sans Book'>Market data (Trase) and company data are linked only at country, commodity and year, for Côte d’Ivoire cocoa and Indonesia palm oil, 2021–2024. </run>
+                    <run>Æ&#10;</run>
+                    <run fontcolor='#000000' fontname='Benton Sans Book'>The comparison shows context, not cause. Company data is synthetic. Deforestation is all-cause.</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#444444' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{CE8728B2-0840-4865-AADA-5D92F7C36175}' />
+    </dashboard>
+    <dashboard enable-sort-zone-taborder='true' name='Company readiness'>
+      <style />
+      <size maxheight='800' maxwidth='1200' minheight='800' minwidth='1200' sizing-mode='fixed' />
+      <datasources>
+        <datasource caption='mart_kpi_monthly (analytics.mart_kpi_monthly) (eudr_capstone)' name='federated.0qpz1ga0pfdtr919zgy0n0n2d3z4' />
+      </datasources>
+      <datasource-dependencies datasource='federated.0qpz1ga0pfdtr919zgy0n0n2d3z4'>
+        <column caption='Commodity' datatype='string' name='[commodity]' role='dimension' type='nominal' />
+        <column caption='Country Iso' datatype='string' name='[country_iso]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+        <column-instance column='[commodity]' derivation='None' name='[none:commodity:nk]' pivot='key' type='nominal' />
+        <column-instance column='[country_iso]' derivation='None' name='[none:country_iso:nk]' pivot='key' type='nominal' />
+      </datasource-dependencies>
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='98000' id='7' param='horz' type-v2='layout-flow' w='98666' x='667' y='1000'>
+            <zone h='98000' id='5' type-v2='layout-basic' w='85333' x='667' y='1000'>
+              <zone h='22250' id='3' name='Plot traceability' w='85333' x='667' y='8125'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='7' />
+                  <format attr='padding' value='3' />
+                  <format attr='background-color' value='#f5f5f5' />
+                </zone-style>
+              </zone>
+              <zone h='20750' id='11' name='High risk share' w='85333' x='667' y='50000'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='7' />
+                  <format attr='padding' value='3' />
+                  <format attr='background-color' value='#f5f5f5' />
+                </zone-style>
+              </zone>
+              <zone h='21000' id='14' name='DDS before customs' w='85333' x='667' y='70750'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='7' />
+                  <format attr='padding' value='3' />
+                  <format attr='background-color' value='#f5f5f5' />
+                </zone-style>
+              </zone>
+              <zone h='19625' id='17' name='Value at risk' w='85333' x='667' y='30375'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='7' />
+                  <format attr='padding' value='3' />
+                  <format attr='background-color' value='#f5f5f5' />
+                </zone-style>
+              </zone>
+              <zone forceUpdate='true' h='7125' id='22' type-v2='text' w='85333' x='667' y='1000'>
+                <formatted-text>
+                  <run fontalignment='1' fontname='Tableau Bold' fontsize='26'>Company readiness (Synthetic data)</run>
+                </formatted-text>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='10' />
+                  <format attr='padding' value='5' />
+                </zone-style>
+              </zone>
+              <zone forceUpdate='true' h='7250' id='23' type-v2='text' w='85333' x='667' y='91750'>
+                <formatted-text>
+                  <run fontcolor='#000000' fontname='Tableau Medium'>Côte d’Ivoire cocoa and Indonesia palm oil. Synthetic company data. Values show how the dashboard behaves, not real company performance.</run>
+                </formatted-text>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='10' />
+                  <format attr='padding' value='5' />
+                </zone-style>
+              </zone>
+            </zone>
+            <zone fixed-size='160' h='98000' id='6' is-fixed='true' param='vert' type-v2='layout-flow' w='13333' x='86000' y='1000'>
+              <zone fixed-size='118' h='15750' id='8' is-fixed='true' mode='radiolist' name='Plot traceability' param='[federated.0qpz1ga0pfdtr919zgy0n0n2d3z4].[none:commodity:nk]' show-all='false' type-v2='filter' w='13333' x='86000' y='1000'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone fixed-size='165' h='21625' id='9' is-fixed='true' mode='radiolist' name='Plot traceability' param='[federated.0qpz1ga0pfdtr919zgy0n0n2d3z4].[none:country_iso:nk]' show-all='false' type-v2='filter' w='13333' x='86000' y='16750'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+            </zone>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#444444' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='900' minheight='900' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='63' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='84000' id='62' param='vert' type-v2='layout-flow' w='84000' x='8000' y='8000'>
+                <zone forceUpdate='true' h='7125' id='22' type-v2='text' w='85333' x='667' y='1000'>
+                  <formatted-text>
+                    <run fontalignment='1' fontname='Tableau Bold' fontsize='26'>Company readiness (Synthetic data)</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='118' h='15750' id='8' mode='dropdown' name='Plot traceability' param='[federated.0qpz1ga0pfdtr919zgy0n0n2d3z4].[none:commodity:nk]' show-all='false' type-v2='filter' w='13333' x='86000' y='1000'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='165' h='21625' id='9' mode='dropdown' name='Plot traceability' param='[federated.0qpz1ga0pfdtr919zgy0n0n2d3z4].[none:country_iso:nk]' show-all='false' type-v2='filter' w='13333' x='86000' y='16750'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='158' h='22250' id='3' is-fixed='true' name='Plot traceability' w='85333' x='667' y='8125'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#f5f5f5' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='137' h='19625' id='17' is-fixed='true' name='Value at risk' w='85333' x='667' y='30375'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#f5f5f5' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='146' h='20750' id='11' is-fixed='true' name='High risk share' w='85333' x='667' y='50000'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#f5f5f5' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='148' h='21000' id='14' is-fixed='true' name='DDS before customs' w='85333' x='667' y='70750'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#f5f5f5' />
+                  </zone-style>
+                </zone>
+                <zone forceUpdate='true' h='7250' id='23' type-v2='text' w='85333' x='667' y='91750'>
+                  <formatted-text>
+                    <run fontcolor='#000000' fontname='Tableau Medium'>Côte d’Ivoire cocoa and Indonesia palm oil. Synthetic company data. Values show how the dashboard behaves, not real company performance.</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#444444' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{7670FD36-1232-4A6B-9021-CE3C5BB39FA0}' />
+    </dashboard>
+    <dashboard enable-sort-zone-taborder='true' name='EU exposure'>
+      <style />
+      <size maxheight='800' maxwidth='1200' minheight='800' minwidth='1200' sizing-mode='fixed' />
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='82625' id='7' param='horz' type-v2='layout-flow' w='98666' x='667' y='10750'>
+            <zone h='82625' id='5' type-v2='layout-basic' w='98666' x='667' y='10750'>
+              <zone h='25785' id='3' name='EU share of volume by year' w='98666' x='667' y='10750'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='10' />
+                  <format attr='padding' value='5' />
+                  <format attr='background-color' value='#f5f5f5' />
+                </zone-style>
+              </zone>
+              <zone h='33251' id='9' name='Volume per commodity' w='98666' x='667' y='36535'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='10' />
+                  <format attr='padding' value='5' />
+                  <format attr='background-color' value='#f5f5f5' />
+                </zone-style>
+              </zone>
+              <zone h='23589' id='10' name='Unknown origin share' w='98666' x='667' y='69786'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='10' />
+                  <format attr='padding' value='5' />
+                  <format attr='background-color' value='#f5f5f5' />
+                </zone-style>
+              </zone>
+            </zone>
+          </zone>
+          <zone forceUpdate='true' h='9750' id='11' type-v2='text' w='98666' x='667' y='1000'>
+            <formatted-text>
+              <run fontalignment='1' fontcolor='#555555' fontname='Tableau Bold' fontsize='26'>EU exposure: cocoa and palm oil, 2020–2024</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='10' />
+              <format attr='padding' value='5' />
+            </zone-style>
+          </zone>
+          <zone forceUpdate='true' h='5625' id='18' type-v2='text' w='98666' x='667' y='93375'>
+            <formatted-text>
+              <run fontcolor='#000000' fontname='Tableau Medium'>Source: Trase, 2020–2024. Trase records the first destination of each flow. Palm oil totals include domestic Indonesian flows, so its EU share is small. Cocoa data gets more detailed in 2024.</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='10' />
+              <format attr='padding' value='5' />
+            </zone-style>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#444444' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='750' minheight='750' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='72' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='84000' id='71' param='vert' type-v2='layout-flow' w='84000' x='8000' y='8000'>
+                <zone forceUpdate='true' h='9750' id='11' type-v2='text' w='98666' x='667' y='1000'>
+                  <formatted-text>
+                    <run fontalignment='1' fontcolor='#555555' fontname='Tableau Bold' fontsize='26'>EU exposure: cocoa and palm oil, 2020–2024</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='176' h='25785' id='3' is-fixed='true' name='EU share of volume by year' w='98666' x='667' y='10750'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#f5f5f5' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='236' h='33251' id='9' is-fixed='true' name='Volume per commodity' w='98666' x='667' y='36535'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#f5f5f5' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='159' h='23589' id='10' is-fixed='true' name='Unknown origin share' w='98666' x='667' y='69786'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#f5f5f5' />
+                  </zone-style>
+                </zone>
+                <zone forceUpdate='true' h='5625' id='18' type-v2='text' w='98666' x='667' y='93375'>
+                  <formatted-text>
+                    <run fontcolor='#000000' fontname='Tableau Medium'>Source: Trase, 2020–2024. Trase records the first destination of each flow. Palm oil totals include domestic Indonesian flows, so its EU share is small. Cocoa data gets more detailed in 2024.</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#444444' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{AC810580-665F-49F5-99C8-943882EA2482}' />
+    </dashboard>
+    <dashboard enable-sort-zone-taborder='true' name='Producing regions'>
+      <style />
+      <size maxheight='800' maxwidth='1200' minheight='800' minwidth='1200' sizing-mode='fixed' />
+      <datasources>
+        <datasource caption='mart_flows_region_year (analytics.mart_flows_region_year) (eudr_capstone)' name='federated.1wv1s4v0jwwa2q118xt4k1w04e3z' />
+      </datasources>
+      <datasource-dependencies datasource='federated.1wv1s4v0jwwa2q118xt4k1w04e3z'>
+        <column caption='Commodity' datatype='string' name='[commodity]' role='dimension' type='nominal' />
+        <column-instance column='[commodity]' derivation='None' name='[none:commodity:nk]' pivot='key' type='nominal' />
+        <column-instance column='[year]' derivation='None' name='[none:year:ok]' pivot='key' type='ordinal' />
+        <column caption='Year' datatype='integer' name='[year]' role='dimension' type='quantitative' />
+      </datasource-dependencies>
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='81345' id='7' param='horz' type-v2='layout-flow' w='98666' x='667' y='9905'>
+            <zone h='81345' id='5' type-v2='layout-basic' w='85333' x='667' y='9905'>
+              <zone h='40674' id='3' name='Top regions by volume' w='85333' x='667' y='9905'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='5' />
+                  <format attr='padding' value='1' />
+                  <format attr='background-color' value='#f5f5f5' />
+                </zone-style>
+              </zone>
+              <zone h='40671' id='11' name='Deforestation by region' w='85333' x='667' y='50579'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='5' />
+                  <format attr='padding' value='1' />
+                  <format attr='background-color' value='#f5f5f5' />
+                </zone-style>
+              </zone>
+            </zone>
+            <zone fixed-size='160' h='81345' id='6' is-fixed='true' param='vert' type-v2='layout-flow' w='13333' x='86000' y='9905'>
+              <zone fixed-size='129' h='17125' id='8' is-fixed='true' mode='radiolist' name='Top regions by volume' param='[federated.1wv1s4v0jwwa2q118xt4k1w04e3z].[none:year:ok]' show-all='false' type-v2='filter' w='13333' x='86000' y='9905'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone fixed-size='164' h='21500' id='9' is-fixed='true' mode='radiolist' name='Top regions by volume' param='[federated.1wv1s4v0jwwa2q118xt4k1w04e3z].[none:commodity:nk]' show-all='false' type-v2='filter' w='13333' x='86000' y='27030'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+            </zone>
+          </zone>
+          <zone forceUpdate='true' h='8905' id='12' type-v2='text' w='98666' x='667' y='1000'>
+            <formatted-text>
+              <run fontalignment='1' fontcolor='#555555' fontname='Tableau Bold' fontsize='26'>Where it comes from: producing regions</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='10' />
+              <format attr='padding' value='5' />
+            </zone-style>
+          </zone>
+          <zone forceUpdate='true' h='7750' id='13' type-v2='text' w='98666' x='667' y='91250'>
+            <formatted-text>
+              <run fontcolor='#000000' fontname='Tableau Medium'>Source: Trase, 2020–2024. Deforestation is all-cause in the region, not caused by one commodity alone. Cocoa volume in “Indirect sourcing” and “Unknown” has no producing region and no deforestation record. Palm oil totals include domestic Indonesian flows.</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='10' />
+              <format attr='padding' value='5' />
+            </zone-style>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#444444' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='850' minheight='850' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='63' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='84000' id='62' param='vert' type-v2='layout-flow' w='84000' x='8000' y='8000'>
+                <zone forceUpdate='true' h='8905' id='12' type-v2='text' w='98666' x='667' y='1000'>
+                  <formatted-text>
+                    <run fontalignment='1' fontcolor='#555555' fontname='Tableau Bold' fontsize='26'>Where it comes from: producing regions</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='129' h='17125' id='8' mode='dropdown' name='Top regions by volume' param='[federated.1wv1s4v0jwwa2q118xt4k1w04e3z].[none:year:ok]' show-all='false' type-v2='filter' w='13333' x='86000' y='9905'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='164' h='21500' id='9' mode='dropdown' name='Top regions by volume' param='[federated.1wv1s4v0jwwa2q118xt4k1w04e3z].[none:commodity:nk]' show-all='false' type-v2='filter' w='13333' x='86000' y='27030'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='40674' id='3' is-fixed='true' name='Top regions by volume' w='85333' x='667' y='9905'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#f5f5f5' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='40671' id='11' is-fixed='true' name='Deforestation by region' w='85333' x='667' y='50579'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#f5f5f5' />
+                  </zone-style>
+                </zone>
+                <zone forceUpdate='true' h='7750' id='13' type-v2='text' w='98666' x='667' y='91250'>
+                  <formatted-text>
+                    <run fontcolor='#000000' fontname='Tableau Medium'>Source: Trase, 2020–2024. Deforestation is all-cause in the region, not caused by one commodity alone. Cocoa volume in “Indirect sourcing” and “Unknown” has no producing region and no deforestation record. Palm oil totals include domestic Indonesian flows.</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#444444' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{E3E0A56B-21E7-4503-A5E1-111D24472829}' />
+    </dashboard>
+    <dashboard name='Story 1' type='storyboard'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run>EUDR readiness from market exposure to company proof</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <style />
+      <size maxheight='868' maxwidth='1066' minheight='868' minwidth='1066' preset-index='17' sizing-mode='fixed' />
+      <zones>
+        <zone h='100000' id='2' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='98348' id='1' param='vert' removable='false' type-v2='layout-flow' w='98500' x='750' y='826'>
+            <zone h='3409' id='3' type-v2='title' w='98500' x='750' y='826' />
+            <zone h='10434' id='4' is-fixed='true' paired-zone-id='5' removable='false' type-v2='flipboard-nav' w='98500' x='750' y='4235' />
+            <zone h='84505' id='5' paired-zone-id='4' removable='false' type-v2='flipboard' w='98500' x='750' y='14669'>
+              <flipboard active-id='5' nav-type='caption' show-nav-arrows='true'>
+                <story-points>
+                  <story-point caption='Cocoa’s EU share is 55–66%, palm oil’s below 10%, so exposure differs by commodity.' captured-sheet='EU exposure' id='1' />
+                  <story-point caption='Production and deforestation sit in a few regions. About 61% of cocoa volume has no known region.' captured-sheet='Producing regions' id='2' />
+                  <story-point caption='Traceability and on-time filing improve over time (synthetic data).' captured-sheet='Company readiness' id='3' />
+                  <story-point caption='Cocoa: readiness improves, but the high-risk share stays at about 54%.' captured-sheet='Bridge' id='4' />
+                  <story-point caption='Palm oil: the high-risk share falls from 56% to 36%.' captured-sheet='Bridge' id='5'>
+                    <capturedDeltas>
+                      <worksheet name='Deforestation Sheet'>
+                        <filter class='categorical' column='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[none:commodity:nk]'>
+                          <groupfilter function='member' level='[none:commodity:nk]' member='&quot;Palm oil&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+                        </filter>
+                      </worksheet>
+                      <worksheet name='Market Sheet'>
+                        <filter class='categorical' column='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[none:commodity:nk]'>
+                          <groupfilter function='member' level='[none:commodity:nk]' member='&quot;Palm oil&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+                        </filter>
+                      </worksheet>
+                      <worksheet name='Readiness Sheet'>
+                        <filter class='categorical' column='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[none:commodity:nk]'>
+                          <groupfilter function='member' level='[none:commodity:nk]' member='&quot;Palm oil&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+                        </filter>
+                      </worksheet>
+                    </capturedDeltas>
+                  </story-point>
+                </story-points>
+              </flipboard>
+            </zone>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#444444' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <simple-id uuid='{38891669-78C4-482A-8B82-8770A8F563AC}' />
+    </dashboard>
+  </dashboards>
+  <windows source-height='72'>
+    <window class='worksheet' name='EU share of volume by year'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[none:commodity:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{C73925C4-CEB0-457F-B05E-362AD218289B}' />
+    </window>
+    <window class='worksheet' name='Volume per commodity'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[none:commodity:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{12E09F63-E5EF-48C6-A9A0-B312CEA864C4}' />
+    </window>
+    <window class='worksheet' name='Unknown origin share'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[none:commodity:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{7C779C3F-57D8-40DB-B796-8D8ED7416E3E}' />
+    </window>
+    <window class='dashboard' name='EU exposure'>
+      <viewpoints>
+        <viewpoint name='EU share of volume by year'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Unknown origin share'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Volume per commodity'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{610E0FC3-0B41-4502-A5D6-4F56D76F56EC}' />
+    </window>
+    <window class='worksheet' name='Top regions by volume'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card mode='radiolist' param='[federated.1wv1s4v0jwwa2q118xt4k1w04e3z].[none:year:ok]' show-all='false' type='filter' />
+            <card mode='radiolist' param='[federated.1wv1s4v0jwwa2q118xt4k1w04e3z].[none:commodity:nk]' show-all='false' type='filter' />
+            <card pane-specification-id='0' param='[federated.1wv1s4v0jwwa2q118xt4k1w04e3z].[none:is_mapped_region:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{2FE7C799-7408-4797-B9CC-6C4583FB1D90}' />
+    </window>
+    <window class='worksheet' name='Deforestation by region'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card mode='radiolist' param='[federated.1wv1s4v0jwwa2q118xt4k1w04e3z].[none:commodity:nk]' show-all='false' type='filter' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{B546093F-2B30-4C06-8102-7B598796AB35}' />
+    </window>
+    <window class='dashboard' name='Producing regions'>
+      <viewpoints>
+        <viewpoint name='Deforestation by region' />
+        <viewpoint name='Top regions by volume' />
+      </viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{373979FD-EE0C-4C3F-8395-3C4C5DEC0F72}' />
+    </window>
+    <window class='worksheet' name='DDS before customs'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card mode='radiolist' param='[federated.0qpz1ga0pfdtr919zgy0n0n2d3z4].[none:country_iso:nk]' show-all='false' type='filter' />
+            <card mode='radiolist' param='[federated.0qpz1ga0pfdtr919zgy0n0n2d3z4].[none:commodity:nk]' show-all='false' type='filter' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{279F0045-65F4-434A-9E5B-4BF1192F9B0A}' />
+    </window>
+    <window class='worksheet' name='High risk share'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card mode='radiolist' param='[federated.0qpz1ga0pfdtr919zgy0n0n2d3z4].[none:country_iso:nk]' show-all='false' type='filter' />
+            <card mode='radiolist' param='[federated.0qpz1ga0pfdtr919zgy0n0n2d3z4].[none:commodity:nk]' show-all='false' type='filter' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{5FCE2DC4-99B1-4D6D-9A58-9CE53ABD736B}' />
+    </window>
+    <window class='worksheet' name='Plot traceability'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card mode='radiolist' param='[federated.0qpz1ga0pfdtr919zgy0n0n2d3z4].[none:commodity:nk]' show-all='false' type='filter' />
+            <card mode='radiolist' param='[federated.0qpz1ga0pfdtr919zgy0n0n2d3z4].[none:country_iso:nk]' show-all='false' type='filter' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{496517B3-B949-452B-B1DC-94412597CE3E}' />
+    </window>
+    <window class='worksheet' name='Value at risk'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card mode='radiolist' param='[federated.0qpz1ga0pfdtr919zgy0n0n2d3z4].[none:commodity:nk]' show-all='false' type='filter' />
+            <card mode='radiolist' param='[federated.0qpz1ga0pfdtr919zgy0n0n2d3z4].[none:country_iso:nk]' show-all='false' type='filter' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{F006BE81-8138-40FB-A5AA-BF21F4ACDBD7}' />
+    </window>
+    <window class='dashboard' name='Company readiness'>
+      <viewpoints>
+        <viewpoint name='DDS before customs'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='High risk share'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Plot traceability'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Value at risk'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{5B098BDF-D3B4-41E2-9D7A-16BD38F04D0F}' />
+    </window>
+    <window class='worksheet' name='Market Sheet'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card mode='radiolist' param='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[none:commodity:nk]' show-all='false' type='filter' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{CA33C4C9-86D9-469A-B03D-DFF3852832EF}' />
+    </window>
+    <window class='worksheet' name='Deforestation Sheet'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card mode='radiolist' param='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[none:commodity:nk]' show-all='false' type='filter' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{7F80FBB9-B493-4E27-891D-8A39A9409E18}' />
+    </window>
+    <window class='worksheet' name='Readiness Sheet'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card mode='radiolist' param='[federated.0aka5ri1fhw8gs1gt79p914cadbs].[none:commodity:nk]' show-all='false' type='filter' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{7A769F13-FDF3-4DBF-99FE-8A0FBBFF99EC}' />
+    </window>
+    <window class='dashboard' name='Bridge'>
+      <viewpoints>
+        <viewpoint name='Deforestation Sheet'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Market Sheet'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Readiness Sheet'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{B4C4EF84-9859-4A29-85D0-6086450EC403}' />
+    </window>
+    <window class='dashboard' maximized='true' name='Story 1'>
+      <viewpoints />
+      <active id='6' />
+      <simple-id uuid='{B031D15E-E778-4061-AEC2-5374466026E5}' />
+    </window>
+  </windows>
+</workbook>

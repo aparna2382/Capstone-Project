@@ -1,10 +1,8 @@
 # Capstone-Project
 
+# European Union Deforestation Regulation (EUDR) Compliance and Analysis (Cocoa and Palm Oil)
 
-
-# EUDR Compliance Readiness: Cocoa and Palm Oil
-
-A data analytics capstone on the EU Deforestation Regulation (EUDR). It combines real trade and deforestation data with a synthetic company compliance layer, and answers one question:
+A data analytics capstone on the EU Deforestation Regulation (EUDR). It combines Trase trade and deforestation data with a company compliance layer and answers one question:
 
 > Which cocoa and palm oil flows into the EU carry deforestation risk, and how ready are companies to prove compliance?
 
@@ -17,8 +15,8 @@ The EUDR (Regulation (EU) 2023/1115) bans placing cocoa, palm oil and other comm
 ## Scope
 
 - **Commodities and countries:** cocoa from Côte d'Ivoire, palm oil from Indonesia
-- **Real data:** Trase, annual, 2020–2024
-- **Synthetic data:** company compliance data, monthly, January 2021 to October 2026 (15 tables)
+- **Market data:** Trase, annual, 2020–2024
+- **Company data:** synthetic compliance data, monthly, January 2021 to October 2026 (15 tables). It is generated for this project and does not describe real companies.
 - The two layers are linked only at country × commodity × year, so the overlap is 2021–2024.
 
 ## The four KPIs
@@ -36,16 +34,16 @@ Rates are always **sum ÷ sum**, never an average of percentages. A batch's risk
 
 ```
 Trase CSVs + synthetic CSVs
-        │  pandas: clean and harmonise
+        │  pandas: clean and harmonise (notebooks)
         ▼
 PostgreSQL  eudr_capstone
-   raw_real (4 tables), raw_synth (15 tables)       
+   raw_real (4 tables), raw_synth (15 tables)          ← loaded as they are
         │  dbt Core
         ▼
    staging (3 views)  →  prep (4 views)  →  marts (3 tables)    [schema: analytics]
         │
         ▼
-   Tableau dashboard
+   Tableau dashboards (4)
 ```
 
 ### dbt layers
@@ -70,62 +68,104 @@ PostgreSQL  eudr_capstone
 
 ```
 Capstone-Project/
-├── main_joint.ipynb        # harmonise the real data
-├── chk_synthetic.ipynb     # validate the synthetic data
-├── load_postgres.ipynb     # load raw tables into PostgreSQL
-├── eudr_dbt/               # dbt project (models, tests, config)
+├── README.md
+├── images/                       # dashboard screenshots
+├── Capstone_dashboard.twbx       # Tableau workbook (includes extracts)
+├── main_joint.ipynb              # harmonise the real data
+├── chk_synthetic.ipynb           # validate the synthetic data
+├── load_postgres.ipynb           # load raw tables into PostgreSQL
+├── eudr_dbt/                     # dbt project (models, tests, config)
 │   ├── models/staging|prep|marts
 │   └── tests/
-└── data/                   # not in the repository (see below)
+└── data/                         # not in the repository (see below)
 ```
 
 ## How to run it
 
-The `data/` folder is not in the repository because of file size. The real data comes from [Trase](https://trase.earth), and the synthetic company tables were generated for this project.
+The `data/` folder is not in the repository because of file size. The market data comes from [Trase](https://trase.earth), and the synthetic company tables were generated for this project.
 
 1. Create a PostgreSQL database called `eudr_capstone`.
 2. Put the clean CSVs in `data/clean/` and the synthetic CSVs in `data/synthetic/`.
 3. Run `load_postgres.ipynb` to create the `raw_real` and `raw_synth` schemas.
-4. Add a dbt profile to `~/.dbt/profiles.yml` (host `localhost`, port `5432`, database `eudr_capstone`, schema `analytics`).
+4. Add a dbt profile to `~/.dbt/profiles.yml` (host `localhost`, port `5432`, database `eudr_capstone`, schema `analytics`). Never commit this file.
 5. From `eudr_dbt/`:
    ```
    dbt debug
    dbt build
    dbt docs generate && dbt docs serve
    ```
+6. Open `Capstone_dashboard.twbx` in Tableau. It contains extracts of the three marts, so it opens with data and no database connection.
 
-## Dashboard (Tableau)
+## Dashboards (Tableau)
 
-Planned pages, each built from one mart:
+Four dashboards, each built from one mart. Each commodity is shown one at a time with its own axis, because palm oil volume is about 25 times cocoa.
 
-1. **EU exposure** (real data): EU share, unknown-origin share and volume by commodity and year (`mart_country_commodity_year`)
-2. **Where it comes from** (real data): volume and deforestation by producing region (`mart_flows_region_year`)
-3. **Company readiness** (synthetic): the four KPIs over time (`mart_kpi_monthly`)
-4. **The bridge**: market data and company KPIs side by side (`mart_country_commodity_year`)
+### 1. Company readiness (synthetic company data)
 
+The four KPIs over time, by commodity and country (`mart_kpi_monthly`).
 
-## Key findings (preliminary)
+![Company readiness](images/dashboard1_company_readiness.png)
 
-- **Scale differs:** palm oil volume is roughly 25 times cocoa over 2020–2024, as it includes domestic consumption as well along with EU.
-- **EU exposure differs:** in the Tableau view of `eu_share`, cocoa stays at roughly 55–66% while palm oil stays below about 10%. Palm oil totals include large domestic Indonesian flows.
-- **Region matching gap:** about 61% of cocoa volume (5.54 of 9.07 million tonnes) sits in regions that do not match a deforestation record. All palm oil volume matches.
+### 2. EU exposure (Trase)
+
+EU share of volume, volume per commodity and unknown-origin share, 2020–2024 (`mart_country_commodity_year`).
+
+![EU exposure](images/dashboard2_eu_exposure.png)
+
+### 3. Producing regions (Trase)
+
+Top regions by volume and deforestation by region (`mart_flows_region_year`).
+
+![Producing regions](images/dashboard3_producing_regions.png)
+
+### 4. Market exposure and company readiness (the bridge)
+
+Deforestation, EU share and the four readiness KPIs side by side, one commodity at a time, 2021–2024 (`mart_country_commodity_year`, `mart_kpi_monthly`, `mart_flows_region_year`). The layers are linked only at country, commodity and year, so the comparison shows context, not cause.
+
+![Market exposure and company readiness](images/dashboard4_bridge.png)
+
+### Tableau story
+
+The workbook also contains a five-point story, *EUDR readiness from market exposure to company proof*, that walks through the dashboards in order:
+
+1. **EU exposure:** cocoa's EU share is 55–66%, palm oil's below 10%.
+2. **Producing regions:** production and deforestation sit in a few regions, and about 61% of cocoa volume has no known region.
+3. **Company readiness:** traceability and on-time filing improve over time (synthetic data).
+4. **Bridge, cocoa:** readiness improves, but the high-risk share stays at about 54%.
+5. **Bridge, palm oil:** the high-risk share falls from 56% to 36%.
+
+Open the *Story* tab in `Capstone_dashboard.twbx` and use Present mode to click through it.
+
+## Key findings
+
+- **Scale differs:** palm oil volume is roughly 25 times cocoa over 2020–2024, so the two never share an axis.
+- **EU exposure differs:** cocoa's EU share rises from 55.5% to 66.2% (2021 to 2024), while palm oil's stays below about 10% (4.0% in 2024). Palm oil totals include large domestic Indonesian flows.
+- **Cocoa origin gap:** about 61% of cocoa volume (5.54 of 9.07 million tonnes, 2020–2024) is assigned to the non-geographic categories *Indirect sourcing* (about 4.0 million t) and *Unknown* (about 1.5 million t), so no producing region is known for it and it has no deforestation record. Cocoa's unknown-origin share falls from 60.7% in 2021 to 51.8% in 2024. All palm oil volume matches a region.
 - **Market data stops at the mill:** Trase shows known origin only to department or mill, not plot. Plot-level proof, which EUDR requires, can only come from company data, which is why the synthetic layer exists.
+- **Readiness improves, but not equally (synthetic data, 2021 to 2024):**
 
-*[Update with final numbers once the dashboard is complete.]*
+  |                          | Cocoa             | Palm oil       |
+  | ------------------------ | ----------------- | -------------- |
+  | Plot traceability        | 21% to 34%        | 25% to 52%     |
+  | DDS filed before customs | 12% to 43%        | 21% to 62%     |
+  | High-risk volume share   | 54% to 53% (flat) | 56% to 36%     |
+  | Value at risk            | €28M to €117M   | €24M to €19M |
+
+  Better paperwork does not automatically lower risk: for cocoa the high-risk share stays at about 54%, and value at risk rises with volume. The improvement trend is built into the synthetic data, so these results show how the dashboard behaves, not how real companies perform.
 
 ## Limitations
 
-- **Synthetic company data:** KPI values show how the dashboard behaves, not how real companies perform. The data has an improvement trend built in, which is an assumption, and no batch falls in the Low risk band.
+- **Synthetic company data:** KPI values are illustrative. The data has an improvement trend built in, which is an assumption, and no batch falls in the Low risk band.
 - **Trase deforestation is all-cause:** it is not limited to the cultivation of one commodity.
 - **First destination:** Trase records the first destination of a flow (for example a Dutch trading hub), not the final consumer.
 - **EU files cover all commodities:** they have no commodity column, so they are used for context only.
 - **Finer detail in 2024:** the jump in cocoa rows in 2024 reflects finer cooperative-level detail, so year-on-year row counts are not comparable.
-- **Narrow bridge:** real and synthetic data link only at country, commodity and year for two country–commodity pairs, 2021–2024.
+- **Narrow bridge:** market and company data link only at country, commodity and year for two country–commodity pairs, 2021–2024.
 
 ## Data sources
 
 - Trase (supply chain flows and territorial deforestation): [https://trase.earth](https://trase.earth)
-- Synthetic company data
+- Synthetic company data: generated for this project
 
 ## Tools
 
